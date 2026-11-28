@@ -1,5 +1,8 @@
 # 04 - Questões e Revisões
 
+**Treino aplicado:** [questionário de arquitetura](Casos/Questionario.md), com 12 questões em inglês e dois desafios abertos em português. Gabarito separado.
+
+
 - [Apostila e índice dos blocos](Apostila_de_Questoes_SAA-C03.md)
 - [Gabarito comentado e índice](Gabarito_Comentado_SAA-C03.md)
 - [Caderno de Erros](Caderno_de_Erros_SAA-C03.md)

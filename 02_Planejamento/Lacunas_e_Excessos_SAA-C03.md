@@ -71,7 +71,6 @@ no Guia ou ser confirmados dentro de aulas relacionadas.
 - Amazon Managed Grafana.
 - Amazon Managed Service for Prometheus.
 - AWS Service Catalog.
-- Amazon Elastic Transcoder.
 - Amazon Kinesis Video Streams.
 
 Esses serviços devem ser apresentados por caso de uso e comparação, sem

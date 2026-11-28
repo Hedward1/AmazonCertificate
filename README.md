@@ -4,7 +4,12 @@ Esta é a página inicial do projeto. A pasta está organizada por função; os
 arquivos-fonte ficam separados do material produzido e não devem ser editados
 durante a rotina normal de estudo.
 
-## Estado atual — 01/08/2026
+## Estudando agora?
+
+- [Trilha de retomada e critérios de prontidão](02_Planejamento/Retomada_SAA-C03.md)
+- [Questionário aplicado: 12 questões e dois casos de arquitetura](04_Questoes_e_Revisoes/Casos/Questionario.md)
+
+## Estado da publicação original (01/08/2026)
 
 - **Exame:** AWS Certified Solutions Architect - Associate (SAA-C03), em inglês.
 - **Perfil:** iniciante absoluto, com conta AWS e pequeno orçamento mensal.
@@ -62,10 +67,10 @@ assistir, consultar ou pular e mostra os títulos exatos dos 425 itens.
 | B24 | 21/08 | [Custos de rede, DR, migração e arquiteturas integradas](03_Guia_do_Estudante/Capitulos/B24_Custos_de_Rede_DR_Migracao_e_Arquiteturas_Integradas.md) | [Estratégias de DR e migração](05_Laboratorios/LAB_B24_Estrategias_DR_e_Migracao_em_Diagrama.md) | [10 questões](04_Questoes_e_Revisoes/Blocos/B24_Questoes.md) | [D+2/D+7](06_Progresso/B24_Checklist_e_Revisoes.md) |
 | B25 | 22/08 | [CloudFormation, operações, custos e Well-Architected](03_Guia_do_Estudante/Capitulos/B25_CloudFormation_Operacoes_Custos_e_Well_Architected.md) | [Auditoria final de custos e cleanup](05_Laboratorios/LAB_B25_Auditoria_Final_de_Custos_e_Cleanup.md) | [10 questões](04_Questoes_e_Revisoes/Blocos/B25_Questoes.md) | [D+2/D+7](06_Progresso/B25_Checklist_e_Revisoes.md) |
 
-## Comece por aqui
+## Como usar os blocos
 
-1. Comece pelo **B01**, mesmo que queira acelerar; ele estabelece o vocabulário
-   e as regras de segurança usados pelos demais blocos.
+1. Se for o primeiro estudo, comece pelo **B01**. Se já começou, identifique o
+   primeiro item pendente pela [trilha de retomada](02_Planejamento/Retomada_SAA-C03.md).
 2. Em cada dia, abra primeiro o [roteiro das aulas da
    Udemy](02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md), assista somente
    o que estiver marcado para assistir/praticar e respeite as marcações de pulo.

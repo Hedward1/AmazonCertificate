@@ -1,7 +1,7 @@
 # Mapa oficial de conteúdo — AWS Certified Solutions Architect – Associate (SAA-C03)
 
 **Finalidade:** referência oficial para mapear as 425 aulas/itens do curso, planejar o estudo e verificar lacunas de cobertura.  
-**Data de consulta:** 01/08/2026.
+**Consulta original:** 01/08/2026. **Atualização pontual:** em 28/11/2026, Amazon Elastic Transcoder foi retirado desta lista após conferência da revisão 1.1. Para o escopo vigente completo, consulte a lista oficial.
 **Idioma deste mapa:** português, com nomes de serviços e termos importantes em inglês preservados para a realização da prova em inglês.
 
 > Este documento traduz e organiza o guia oficial da AWS. As listas oficiais de serviços em escopo e fora do escopo são **não exaustivas** e estão sujeitas a alteração. Portanto, a ausência de um serviço nas duas listas não prova, sozinha, que ele esteja fora do exame. Para classificar uma aula, a correspondência com os conhecimentos e habilidades das 14 tarefas é o critério principal.
@@ -16,6 +16,7 @@
 - [Tecnologias e conceitos](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-technologies-concepts.html)
 - [Serviços AWS em escopo](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html)
 - [Serviços AWS fora do escopo](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-out-of-scope-services.html)
+- [Histórico de revisões](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html)
 - [Como os nomes dos serviços aparecem no exame](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-service-mentions.html)
 
 ## Visão geral do exame
@@ -516,7 +517,6 @@ Esta é a lista oficial consultada em 01/08/2026. Ela é **não exaustiva**, est
 
 ### Media Services
 
-- Amazon Elastic Transcoder
 - Amazon Kinesis Video Streams
 
 ### Migration and Transfer
