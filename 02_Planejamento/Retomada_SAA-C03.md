@@ -57,6 +57,31 @@ delas como inédita ao usar o questionário completo.
   A AWS descreve 50 questões pontuadas e 15 não pontuadas, sem distingui-las
   na tela. Responda a todas.
 
+## Idioma e ritmo antes de agendar
+
+- **Prova em inglês:** quem não tem inglês como língua nativa pode pedir
+  **ESL +30** na conta AWS Certification **antes de se inscrever**.
+  Abra as acomodações de exame, selecione **ESL +30 MINUTOS** e crie a solicitação.
+  Faça isso uma vez e confira, antes de pagar, se a duração exibida é a esperada:
+  130 minutos no formato padrão ou 160 minutos com a extensão.
+- **Prova em português do Brasil:** a interface permite ver o enunciado em
+  inglês se algum termo traduzido gerar dúvida. Na modalidade online, o idioma
+  do fiscal é separado do idioma da prova. O português não aparece na lista de
+  idiomas de supervisão online publicada pela AWS; verifique as opções ao agendar.
+- **No simulado:** mantenha 130 minutos como padrão e, na última tentativa,
+  reproduza a duração confirmada do seu agendamento. Use estes pontos de
+  controle aproximados, em minutos decorridos, para não deixar questões em branco:
+
+| Tempo total | Questão 20 | Questão 40 | Primeira passada | Revisão |
+|---:|---:|---:|---:|---:|
+| 130 min | 35 min | 70 min | 115 min | 15 min |
+| 160 min, com ESL +30 | 43 min | 86 min | 140 min | 20 min |
+
+Se travar entre duas alternativas, escolha a melhor provisoriamente, marque para
+revisão e avance. Abra a
+[política oficial da AWS sobre idiomas e acomodações](https://aws.amazon.com/pt/certification/policies/before-testing/)
+antes de agendar.
+
 ## Referências vigentes consultadas em 28/11/2026
 
 - [Guia oficial e pesos](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html)
