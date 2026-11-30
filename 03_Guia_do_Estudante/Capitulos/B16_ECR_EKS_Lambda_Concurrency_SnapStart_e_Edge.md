@@ -1,7 +1,5 @@
 # B16 — ECR, EKS, Lambda, concurrency, SnapStart e edge
 
-**Data planejada:** 12/08/2026<br>
-**Comece pelas aulas:** [roteiro B16 — aulas 203–216](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b16); faça `Q15`<br>
 **Domínios:** 2 — Resilient; 3 — High-Performing<br>
 **Tarefas principais:** 2.1 e 3.2<br>
 **Tarefas secundárias:** 1.2, 3.3, 4.2 e 4.3<br>
@@ -22,17 +20,11 @@ Ao concluir, você deverá:
 9. comparar Lambda@Edge e CloudFront Functions;
 10. executar e limpar uma função mínima com menor privilégio.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 203–204 | padrões ECS e cleanup completo |
-| 205 | ECR, image security e lifecycle |
-| 206–207 | EKS, Kubernetes e custo do control plane; hands-on só walkthrough |
-| 208–210 | serverless e modelo do Lambda |
-| 211–214 | hands-on, quotas e concurrency |
-| 215 | SnapStart e cold start |
-| 216 | Lambda@Edge versus CloudFront Functions |
+Diferencie limite de concorrência de redução da latência de inicialização.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. ECR e supply chain de images
 
@@ -263,6 +255,17 @@ start; roles/policies; edge comparison; lista completa de cleanup.
 - [Checklist B16](../../06_Progresso/B16_Checklist_e_Revisoes.md)
 - Próximo: B17 — VPC, DynamoDB, API Gateway, Step Functions e Cognito.
 
+## Checkpoint de arquitetura
+
+Uma Lambda de importação consome a concorrência disponível da conta e prejudica sua API. A API também sofre com cold starts.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use reserved concurrency para limitar a importação e reservar capacidade para funções que precisem de isolamento. Para reduzir cold starts da API, avalie provisioned concurrency ou SnapStart em um runtime e versão compatíveis, considerando custo e restrições.
+
+</details>
+
 ## 13. Referências oficiais
 
 - [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)
@@ -276,3 +279,5 @@ start; roles/policies; edge comparison; lista completa de cleanup.
 - [Lambda concurrency](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
 - [Lambda SnapStart](https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html)
 - [CloudFront edge functions](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/edge-functions.html)
+
+[Roteiro complementar da Udemy para B16 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b16).

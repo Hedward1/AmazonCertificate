@@ -1,7 +1,5 @@
 # B11 — S3: segurança, versioning, replication, classes, lifecycle e eventos
 
-**Data planejada:** 06/08/2026<br>
-**Comece pelas aulas:** [roteiro B11 — aulas 128–149](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b11); faça `Q09` e `Q10`<br>
 **Domínios:** 1, 2, 3 e 4<br>
 **Tarefas principais:** 3.1 — Determine high-performing and/or scalable storage solutions; 4.1 — Design cost-optimized storage solutions; 1.1 — Design secure access to AWS resources; 2.2 — Design resilient architectures<br>
 **Secundárias:** 1.3, 2.1 e 3.5<br>
@@ -26,25 +24,11 @@ Ao terminar, você deverá conseguir:
 13. otimizar uploads/downloads e usar Batch Operations;
 14. explicar Storage Lens e executar cleanup version-aware.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 128–129 | modelo S3 e hands-on |
-| 130–131 | bucket policy e Block Public Access, alta prioridade |
-| 132–133 | website; lembrar HTTP-only no endpoint |
-| 134–135 | version IDs e delete markers |
-| 136–138 | SRR/CRR, role e limites |
-| 139–140 | storage classes e custos não óbvios |
-| 141 | S3 Express One Zone/directory bucket |
-| Q09 | quiz básico |
-| 142–143 | lifecycle current/noncurrent |
-| 144 | Requester Pays |
-| 145–146 | notifications e idempotência |
-| 147 | performance/multipart/ranges |
-| 148 | Batch Operations |
-| 149 | Storage Lens |
-| Q10 | quiz avançado |
+Diferencie proteção contra exclusão acidental, cópia entre regiões e transição de classe.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Modelo do S3
 
@@ -327,3 +311,16 @@ replication destination, notifications e policies.
 - [S3 performance guidelines](https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance-guidelines.html)
 - [S3 Batch Operations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/batch-ops.html)
 - [S3 Storage Lens](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage_lens.html)
+
+## Checkpoint de arquitetura
+
+CSV de origem deve ser recuperável após sobrescrita e ficar mais barato quando envelhecer. Como impedir que versões antigas acumulem indefinidamente?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Habilite Versioning e use Lifecycle para transição de objetos conforme o padrão de acesso, além de regras para versões não atuais. Escolha prazos que preservem a janela de recuperação e considerem custos de transição, recuperação e duração mínima das classes.
+
+</details>
+
+[Roteiro complementar da Udemy para B11 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b11).

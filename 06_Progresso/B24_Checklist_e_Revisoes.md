@@ -1,15 +1,13 @@
 # B24 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 21/08/2026<br>
-**D+2:** 24/08/2026<br>
-**D+7:** 28/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** custos de rede, DR, migração e arquiteturas integradas
 
 ## 1. Conclusão do estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B24](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b24) | 346–366 e Q24–Q26 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B24_Custos_de_Rede_DR_Migracao_e_Arquiteturas_Integradas.md) | explicar objetivos sem consulta | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B24_Estrategias_DR_e_Migracao_em_Diagrama.md) | executar dentro do custo e validar cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B24_Questoes.md) | responder 10 antes do gabarito | [ ] |
@@ -19,7 +17,6 @@
 
 ### Resultado inicial
 
-- **Quiz Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Confiança baixa:** ____
 - **Tempo:** ____ minutos
@@ -39,7 +36,7 @@
 - [ ] cleanup concluído;
 - [ ] sessão encerrada.
 
-## 2. D+2 — 24/08/2026
+## 2. D+2
 
 Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 
@@ -70,7 +67,7 @@ Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 - **Próxima ação:**
 - **Recurso residual:** nenhum / investigar
 
-## 3. D+7 — 28/08/2026
+## 3. D+7
 
 Resolva em inglês quando possível, sem consultar. Use no máximo 15 minutos.
 

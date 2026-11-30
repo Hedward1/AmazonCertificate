@@ -1,10 +1,6 @@
 # B01 — Infraestrutura global, responsabilidade compartilhada e IAM
 
-**Data planejada:** 25/07/2026  
 **Nível:** iniciante absoluto  
-**Comece pelas aulas da Udemy:** [roteiro B01 — aulas
-001–018](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b01);
-recupere ou assista `008`, `010–012` e `014–018`  
 **Domínios oficiais:** 1 — Design Secure Architectures; 2 — Design Resilient
 Architectures  
 **Tarefas principais:** 1.1 — Design secure access to AWS resources; 2.2 —
@@ -12,7 +8,7 @@ Design highly available and/or fault-tolerant architectures
 **Tarefas secundárias:** 2.1 — Design scalable and loosely coupled
 architectures; 3.4 — Determine high-performing and/or scalable network
 architectures  
-**Tempo sugerido:** 50 minutos de teoria, além das aulas, laboratório e questões
+**Tempo sugerido:** 50 minutos de teoria, além do laboratório e das questões
 do cronograma
 
 ## 1. O que você deve conseguir fazer ao terminar
@@ -416,9 +412,8 @@ workloads. Para CLI local, métodos atuais incluem autenticação de curta dura�
 com sessão de console e IAM Identity Center. Access keys de IAM user devem ser
 tratadas como exceção, não como primeira escolha.
 
-> O AWS SDK aparece na aula 18 para explicar acesso programático, mas o guia
-> oficial do exame lista SDKs como fora de escopo. Aprenda a diferença entre
-> console, CLI e API; não gaste tempo memorizando código de SDK.
+> Entenda a diferença entre console, CLI e API. O guia oficial do exame
+> lista SDKs fora do escopo.
 
 ### Cenário resolvido 3 — EC2 precisa ler S3
 
@@ -514,6 +509,17 @@ Responda em voz alta antes de consultar:
 - [Gabarito B01](../../04_Questoes_e_Revisoes/Blocos/B01_Gabarito.md)
 - [Revisões B01](../../06_Progresso/B01_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+Uma empresa quer que a aplicação sobreviva à perda de um datacenter e mantenha dados na mesma região geográfica. Onde distribuir os componentes?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use pelo menos duas AZs na mesma Region e distribua também as dependências críticas. AWS protege a infraestrutura física. O cliente administra o sistema convidado no EC2 e controla a classificação e o acesso aos dados.
+
+</details>
+
 ## 16. Referências oficiais
 
 - [AWS Regions and Availability Zones](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html)
@@ -531,3 +537,5 @@ Responda em voz alta antes de consultar:
 - [AWS CLI authentication options](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-authentication.html)
 
 **Última verificação das referências:** 24/07/2026.
+
+[Roteiro complementar da Udemy para B01 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b01).

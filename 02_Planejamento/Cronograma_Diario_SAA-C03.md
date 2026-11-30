@@ -1,5 +1,7 @@
 # Cronograma diário de preparação — AWS SAA-C03
 
+> **Registro do plano de julho/agosto de 2026.** Para estudar agora, abra o [plano de estudo dia a dia](Estudo_Dia_a_Dia_SAA-C03.md).
+
 **Período:** 25/07/2026 a 31/08/2026  
 **Carga:** 3 horas líquidas por dia, de segunda a sábado  
 **Descanso:** todos os domingos, sem aulas, questões ou revisões  

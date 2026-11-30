@@ -1,7 +1,5 @@
 # B17 — Serverless: VPC, DynamoDB, API Gateway, Step Functions e Cognito
 
-**Data planejada:** 13/08/2026<br>
-**Comece pelas aulas:** [roteiro B17 — aulas 217–225](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b17); faça `Q16`<br>
 **Domínios:** 1 — Secure; 2 — Resilient; 3 — High-Performing<br>
 **Tarefas principais:** 1.2, 2.1, 3.2 e 3.3<br>
 **Tarefas secundárias:** 4.2 e 4.3<br>
@@ -22,16 +20,11 @@ Ao concluir, você deverá:
 9. diferenciar Cognito User Pools e Identity Pools;
 10. construir e limpar uma mini-API serverless.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 217 | Lambda em VPC, subnets, SG, endpoints/NAT |
-| 218 | RDS invocando Lambda e event notifications |
-| 219–221 | DynamoDB, capacity, indexes, Streams, global tables, DAX |
-| 222–223 | API Gateway e hands-on |
-| 224 | Step Functions e service integrations |
-| 225 | Cognito User/Identity Pools |
+Escreva as consultas da aplicação antes de desenhar as chaves do DynamoDB.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Lambda em VPC
 
@@ -269,6 +262,17 @@ workflow com Retry/Catch; Cognito; custo e cleanup.
 - [Checklist B17](../../06_Progresso/B17_Checklist_e_Revisoes.md)
 - Próximo: B18 — arquiteturas serverless, bancos e analytics.
 
+## Checkpoint de arquitetura
+
+Uma API grava eventos e lista os eventos de um cliente por período. Um cliente concentra grande parte do tráfego. Como começar o modelo?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Modele o acesso por cliente com partition key e timestamp na sort key. Simule a distribuição e as taxas para o cliente de maior volume. Se necessário, avalie buckets de tempo ou sharding, explicitando o custo de consultar e juntar várias partições. Modele separadamente a idempotência de gravação.
+
+</details>
+
 ## 13. Referências oficiais
 
 - [Lambda com VPC](https://docs.aws.amazon.com/lambda/latest/dg/configuration-vpc.html)
@@ -278,3 +282,5 @@ workflow com Retry/Catch; Cognito; custo e cleanup.
 - [AWS AppSync](https://docs.aws.amazon.com/appsync/latest/devguide/what-is-appsync.html)
 - [Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html)
 - [Amazon Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html)
+
+[Roteiro complementar da Udemy para B17 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b17).

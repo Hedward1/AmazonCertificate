@@ -1,7 +1,8 @@
 # 02 - Planejamento
 
-- [Cronograma diário](Cronograma_Diario_SAA-C03.md)
-- [Roteiro diário das aulas da Udemy](Roteiro_de_Aulas_por_Dia_SAA-C03.md)
+- [Plano de estudo dia a dia](Estudo_Dia_a_Dia_SAA-C03.md)
+- [Cronograma original (histórico)](Cronograma_Diario_SAA-C03.md)
+- [Roteiro complementar da Udemy](Roteiro_de_Aulas_por_Dia_SAA-C03.md)
 - [Matriz de cobertura](Matriz_Cobertura_SAA-C03.csv)
 - [Matriz das 189 competências oficiais](Matriz_Competencias_Oficiais_SAA-C03.csv)
 - [Análise inicial de cobertura](Analise_Inicial_Cobertura_SAA-C03.md)

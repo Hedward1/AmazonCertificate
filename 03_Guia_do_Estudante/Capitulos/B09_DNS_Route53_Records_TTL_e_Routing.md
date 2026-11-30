@@ -1,7 +1,5 @@
 # B09 — DNS, Route 53, records, TTL e políticas de roteamento
 
-**Data planejada:** 04/08/2026<br>
-**Comece pelas aulas:** [roteiro B09 — aulas 101–110](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b09); o quiz fica no B10<br>
 **Domínios:** 2, 3 e 4<br>
 **Tarefa principal:** 3.4 — Determine high-performing and/or scalable network architectures<br>
 **Secundárias:** 2.2 e 4.4<br>
@@ -24,19 +22,11 @@ Ao terminar, você deverá conseguir:
 11. testar DNS sem criar domínio/hosted zone;
 12. identificar custo recorrente e cleanup.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 101 | vocabulário e fluxo de DNS |
-| 102 | Route 53: domain registration, DNS e health checking |
-| 103 | entender custo/renovação; não registrar domínio no LAB |
-| 104–105 | records e targets; acompanhar sem criar EC2 |
-| 106 | TTL, cache e mudança planejada |
-| 107 | CNAME versus Alias, alta prioridade |
-| 108 | simple routing |
-| 109 | weighted routing e pesos relativos |
-| 110 | latency routing e Regions |
+Acompanhe a resolução do nome e indique onde respostas antigas podem ficar em cache.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Fluxo DNS
 
@@ -250,3 +240,16 @@ apex→ALB, canary 5%, duas Regions por latência e nome interno.
 - [DNS record types](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/ResourceRecordTypes.html)
 - [Weighted routing](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-weighted.html)
 - [Latency routing](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html)
+
+## Checkpoint de arquitetura
+
+Você precisa apontar o domínio raiz de uma hosted zone pública para um ALB e migrar tráfego gradualmente entre dois ALBs.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use registros alias ponderados do Route 53 para os ALBs. O roteamento ponderado opera nas respostas DNS. Caches e padrões de resolução fazem a distribuição observada de requisições diferir dos pesos configurados.
+
+</details>
+
+[Roteiro complementar da Udemy para B09 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b09).

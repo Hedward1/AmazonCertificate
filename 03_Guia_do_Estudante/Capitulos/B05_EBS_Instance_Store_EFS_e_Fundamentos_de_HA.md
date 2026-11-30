@@ -1,8 +1,6 @@
 # B05 — EBS, instance store, EFS e fundamentos de alta disponibilidade
 
-**Data planejada:** 30/07/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B05 — aulas 061–071](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b05); assista `061–071` e faça `Q04`<br>
 **Domínios oficiais:** 1 — Design Secure Architectures; 2 — Design Resilient Architectures; 3 — Design High-Performing Architectures; 4 — Design Cost-Optimized Architectures<br>
 **Tarefas principais:** 3.1 — Determine high-performing and/or scalable storage solutions; 1.3 — Determine appropriate data security controls; 2.2 — Design highly available and/or fault-tolerant architectures<br>
 **Tarefas secundárias:** 4.1 — Design cost-optimized storage solutions; 3.4 — Determine high-performing and/or scalable network architectures<br>
@@ -23,17 +21,11 @@ Ao terminar, você deverá conseguir:
    superprovisionar storage;
 9. reconhecer o papel inicial de um Elastic Load Balancer.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 61 — AMI Hands On | acompanhe o ciclo e audite snapshots residuais |
-| 62 — EC2 Instance Store | alta prioridade: efêmero e ligado ao host |
-| 63–65 — tipos, Multi-Attach e encryption do EBS | estudar integralmente |
-| 66–68 — EFS e comparação com EBS | estudar integralmente; atualize o modelo de performance com este capítulo |
-| 69 — cleanup | reproduzir depois do LAB B05 |
-| Q04 | fazer antes das questões autorais |
-| 70–71 — HA, scalability e ELB | base conceitual para B06–B07 |
+Classifique o armazenamento pela interface usada pela aplicação e pela vida útil dos dados.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Fundamentos: interface, escopo e vida útil
 
@@ -266,3 +258,16 @@ Sem consultar: (1) desenhe o escopo dos três storages; (2) escolha o tipo EBS p
 - [Amazon EFS features](https://docs.aws.amazon.com/efs/latest/ug/features.html)
 - [EFS performance](https://docs.aws.amazon.com/efs/latest/ug/performance.html)
 - [Elastic Load Balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)
+
+## Checkpoint de arquitetura
+
+Três instâncias Linux em AZs distintas precisam editar o mesmo diretório POSIX. Cada uma também precisa de espaço de trabalho descartável para conversões.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use EFS Regional para o diretório compartilhado e monte-o usando os mount targets adequados. Para espaço descartável, avalie instance store em tipos compatíveis, com insumos e resultados duráveis fora dele.
+
+</details>
+
+[Roteiro complementar da Udemy para B05 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b05).

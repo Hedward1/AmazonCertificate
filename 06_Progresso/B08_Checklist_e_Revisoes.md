@@ -1,15 +1,13 @@
 # B08 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 03/08/2026<br>
-**D+2:** 05/08/2026<br>
-**D+7:** 10/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** RDS, Aurora, backup, segurança, Proxy e ElastiCache
 
 ## 1. Estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B08](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b08) | 87–100 + Q06 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B08_RDS_Aurora_RDS_Proxy_e_ElastiCache.md) | explicar objetivos | [ ] |
 | [LAB](../05_Laboratorios/LAB_B08_Projeto_RDS_Privado_Aurora_Proxy_e_Cache.md) | diagrama e zero criação | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B08_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -31,7 +29,7 @@
 - [ ] custos listados;
 - [ ] inventário final igual ao inicial.
 
-## 2. D+2 — 05/08/2026
+## 2. D+2
 
 Sem consulta, em 10 minutos:
 
@@ -55,7 +53,7 @@ Sem consulta, em 10 minutos:
 
 **Resultado:** ____/7. **Erro reaberto:** ____________________.
 
-## 3. D+7 — 10/08/2026
+## 3. D+7
 
 Projete um banco de e-commerce com HA, relatórios, recuperação às 14:57,
 conexões Lambda e catálogo cacheado. Selecione topologias, endpoints, segurança,

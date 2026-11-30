@@ -1,15 +1,13 @@
 # B15 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 11/08/2026<br>
-**D+2:** 13/08/2026<br>
-**D+7:** 18/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** Kinesis, Data Firehose, Amazon MQ, containers e ECS
 
 ## 1. Conclusão inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b15) | 191–202 e Q14 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B15_Streaming_Amazon_MQ_e_ECS.md) | explicar tabela de decisão | [ ] |
 | [LAB](../05_Laboratorios/LAB_B15_Streaming_e_Inspecao_ECS.md) | diagrama + inspeção read-only | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B15_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -34,7 +32,7 @@
 - [ ] service scaling e capacity scaling separados;
 - [ ] nenhum ARN/segredo salvo.
 
-## 2. D+2 — 13/08/2026
+## 2. D+2
 
 Sem consulta:
 
@@ -56,7 +54,7 @@ Sem consulta:
 
 **Resultado:** ____ / 6
 
-## 3. D+7 — 18/08/2026
+## 3. D+7
 
 Uma empresa recebe transações para dois consumers com replay, entrega logs ao
 S3, mantém uma integração JMS e executa APIs containerizadas sem querer

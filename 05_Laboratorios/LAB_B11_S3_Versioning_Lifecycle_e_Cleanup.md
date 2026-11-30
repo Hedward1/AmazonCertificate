@@ -1,7 +1,6 @@
 # LAB B11 — S3 versioning, lifecycle e cleanup completo
 
 **Tempo:** 35 minutos<br>
-**Aulas:** 128–149<br>
 **Capítulo:** [B11](../03_Guia_do_Estudante/Capitulos/B11_S3_Seguranca_Versioning_Replication_Classes_e_Eventos.md)<br>
 **Modo:** criação controlada de um bucket e objetos pequenos<br>
 **Custo esperado:** centavos ou menos; validar preço vigente antes de começar

@@ -1,8 +1,7 @@
 # B01 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 25/07/2026  
-**D+2:** 27/07/2026  
-**D+7:** 01/08/2026  
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** infraestrutura global, shared responsibility, segurança da conta e
 IAM básico
 
@@ -10,7 +9,6 @@ IAM básico
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B01](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b01) | recuperar ou assistir 8, 10–12 e 14–18; tratar os demais conforme o roteiro | [ ] |
 | [Capítulo B01](../03_Guia_do_Estudante/Capitulos/B01_Infraestrutura_Global_Responsabilidade_e_IAM.md) | explicar os oito objetivos sem consulta | [ ] |
 | [Laboratório B01](../05_Laboratorios/LAB_B01_Seguranca_da_Conta_IAM.md) | concluir validações e cleanup | [ ] |
 | [Questões B01](../04_Questoes_e_Revisoes/Blocos/B01_Questoes.md) | responder as 10 antes de abrir o gabarito | [ ] |
@@ -25,7 +23,7 @@ IAM básico
 - **Tópico mais fraco:**
 - **Regra que preciso memorizar:**
 
-## 2. D+2 — 27/07/2026
+## 2. D+2
 
 Não releia o capítulo antes da primeira tentativa. Use no máximo 10 minutos.
 
@@ -57,7 +55,7 @@ Não releia o capítulo antes da primeira tentativa. Use no máximo 10 minutos.
 - **Resultado:** ____ / 8
 - **Erros reabertos no Caderno de Erros:**
 
-## 3. D+7 — 01/08/2026
+## 3. D+7
 
 Resolva o cenário sem consultar. Use no máximo 12 minutos.
 

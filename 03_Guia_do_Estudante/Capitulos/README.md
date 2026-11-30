@@ -3,10 +3,7 @@
 Os capítulos são produzidos na ordem dos blocos do cronograma. Cada arquivo liga
 teoria, comparações, cenários, laboratório, questões e revisões.
 
-Todo capítulo novo deve começar com um link para o bloco correspondente no
-[Roteiro diário das aulas da
-Udemy](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md), incluindo a
-seleção resumida de aulas antes dos objetivos de aprendizagem.
+O [plano diário](../../02_Planejamento/Estudo_Dia_a_Dia_SAA-C03.md) indica o que estudar, praticar e entregar em cada bloco. Cada capítulo começa pelos objetivos e inclui um checkpoint com resposta comentada.
 
 | Bloco | Conteúdo | Estado |
 |---|---|---|

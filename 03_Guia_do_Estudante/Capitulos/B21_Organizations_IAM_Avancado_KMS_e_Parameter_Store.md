@@ -1,9 +1,6 @@
 # B21 — Organizations, IAM avançado, KMS e Parameter Store
 
-**Data planejada:** 18/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B21 — aulas 283–300](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b21); Nenhuma aula é pulada.<br>
-**Quizzes:** Q22<br>
 **Domínios oficiais:** 1 — Design Secure Architectures<br>
 **Tarefas:** 1.1 e 1.3 principais; 1.2 secundária<br>
 **Pré-requisito:** B20 — observabilidade e auditoria
@@ -21,16 +18,11 @@
 9. Comparar tipos de KMS key.
 10. Escolher Parameter Store pelo requisito.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 283–291 | Organizations, policies, Identity Center, Directory Service e Control Tower |
-| 292–298 | Criptografia, KMS, multi-Region, S3 e AMI criptografada |
-| 299–300 | Parameter Store; prática de leitura |
-| Q22 | Fazer depois das questões autorais |
+Separe o limite da organização, a permissão da identidade e o acesso à chave de criptografia.
 
-Use as aulas para o primeiro mapa, este capítulo para consolidar decisões, o laboratório para praticar e as questões para diagnosticar lacunas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Vocabulário essencial
 
@@ -319,6 +311,17 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - Operação gerenciada reduz tarefas, mas não remove responsabilidade.
 - Os simulados combinam estes conceitos.
 
+## Checkpoint de arquitetura
+
+Uma conta membro tem uma SCP que admite determinada ação KMS, mas a aplicação recebe `AccessDenied` ao ler um objeto SSE-KMS.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Verifique `s3:GetObject` e `kms:Decrypt` e a autorização efetiva da chave. Uma SCP define um limite para as permissões aplicáveis. Em acesso entre contas, valide também a política do bucket, a key policy e as permissões na conta chamadora.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [SCPs](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html)
@@ -340,3 +343,5 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - [Questões B21](../../04_Questoes_e_Revisoes/Blocos/B21_Questoes.md)
 - [Gabarito B21](../../04_Questoes_e_Revisoes/Blocos/B21_Gabarito.md)
 - [Checklist e revisões B21](../../06_Progresso/B21_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B21 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b21).

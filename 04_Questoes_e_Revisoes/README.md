@@ -11,10 +11,8 @@
 
 Resolva cada bloco sem abrir o gabarito. Registre tanto respostas erradas quanto
 respostas corretas dadas com baixa confiança. B01–B25 somam 250 questões e 250
-respostas comentadas. `SIM-A` e `SIM-C` são as tentativas autorais agendadas; o
-Practice Udemy permanece reservado para 28/08, e o `SIM-B` autoral serve
-apenas como tentativa extra posterior ou substituto se a Udemy estiver
-indisponível. Os três simulados autorais estão versionados em pastas separadas,
+respostas comentadas. A sequência do plano ativo é SIM-A, SIM-B e SIM-C.
+Os três simulados autorais estão versionados em pastas separadas,
 com questões, gabarito comentado, relatório e banco estruturado. Para preservar
 a tentativa, abra somente o caderno de questões; deixe o gabarito e o JSON
 fechados até terminar os 130 minutos.

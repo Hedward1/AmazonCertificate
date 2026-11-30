@@ -1,7 +1,5 @@
 # B18 — Arquiteturas serverless, bancos e analytics
 
-**Data planejada:** 14/08/2026<br>
-**Comece pelas aulas:** [roteiro B18 — aulas 226–244](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b18); faça `Q17–Q18`<br>
 **Domínios:** 2 — Resilient; 3 — High-Performing; 4 — Cost-Optimized<br>
 **Tarefas principais:** 2.1, 3.3, 3.5 e 4.3<br>
 **Tarefas secundárias:** 1.3, 2.2 e 3.2<br>
@@ -22,16 +20,11 @@ Ao concluir, você deverá:
 9. reconhecer OpenSearch e EMR;
 10. prever custos de dados examinados, clusters, cache e replicação.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 226–229 | aplicações mobile/web, microservices e distribuição de updates |
-| 230–239 | seleção de banco por modelo/acesso |
-| 240–241 | Athena e custo por dados examinados |
-| 242 | Redshift como warehouse analítico |
-| 243 | OpenSearch para busca/log analytics |
-| 244 | EMR para frameworks distribuídos |
+Classifique consulta transacional, busca, cache e análise ad hoc pelo padrão de acesso.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 O bloco abre analytics; Glue, Lake Formation, Amazon QuickSuite no guia
 SAA-C03, Amazon Quick na documentação do produto e Amazon Quick Sight para BI,
@@ -292,6 +285,17 @@ aplicação serverless e liste custos/resíduos.
 - [Checklist B18](../../06_Progresso/B18_Checklist_e_Revisoes.md)
 - Próximo: B19 — pipeline de analytics e serviços complementares.
 
+## Checkpoint de arquitetura
+
+Uma aplicação precisa guardar pedidos com integridade relacional e consultar arquivos históricos no S3 com SQL somente algumas vezes por mês.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use um banco relacional como RDS/Aurora para a operação transacional e Athena para consultar os arquivos no S3. Catálogo, Parquet e particionamento por filtros recorrentes ajudam a administrar esquema e reduzir dados lidos.
+
+</details>
+
 ## 14. Referências oficiais
 
 - [Choosing an AWS database service](https://docs.aws.amazon.com/databases-on-aws-how-to-choose/)
@@ -303,3 +307,5 @@ aplicação serverless e liste custos/resíduos.
 - [Amazon Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)
 - [Amazon OpenSearch Service](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
 - [Amazon EMR](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html)
+
+[Roteiro complementar da Udemy para B18 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b18).

@@ -40,33 +40,6 @@ EXPECTED_LANGUAGES = {
     **{block: (2, 8) for block in range(14, 20)},
     **{block: (0, 10) for block in range(20, 26)},
 }
-EXPECTED_DATES = {
-    1: ("25/07/2026", "27/07/2026", "01/08/2026"),
-    2: ("27/07/2026", "29/07/2026", "03/08/2026"),
-    3: ("28/07/2026", "30/07/2026", "04/08/2026"),
-    4: ("29/07/2026", "31/07/2026", "05/08/2026"),
-    5: ("30/07/2026", "01/08/2026", "06/08/2026"),
-    6: ("31/07/2026", "03/08/2026", "07/08/2026"),
-    7: ("01/08/2026", "03/08/2026", "08/08/2026"),
-    8: ("03/08/2026", "05/08/2026", "10/08/2026"),
-    9: ("04/08/2026", "06/08/2026", "11/08/2026"),
-    10: ("05/08/2026", "07/08/2026", "12/08/2026"),
-    11: ("06/08/2026", "08/08/2026", "13/08/2026"),
-    12: ("07/08/2026", "10/08/2026", "14/08/2026"),
-    13: ("08/08/2026", "10/08/2026", "15/08/2026"),
-    14: ("10/08/2026", "12/08/2026", "17/08/2026"),
-    15: ("11/08/2026", "13/08/2026", "18/08/2026"),
-    16: ("12/08/2026", "14/08/2026", "19/08/2026"),
-    17: ("13/08/2026", "15/08/2026", "20/08/2026"),
-    18: ("14/08/2026", "17/08/2026", "21/08/2026"),
-    19: ("15/08/2026", "17/08/2026", "22/08/2026"),
-    20: ("17/08/2026", "19/08/2026", "24/08/2026"),
-    21: ("18/08/2026", "20/08/2026", "25/08/2026"),
-    22: ("19/08/2026", "21/08/2026", "26/08/2026"),
-    23: ("20/08/2026", "22/08/2026", "27/08/2026"),
-    24: ("21/08/2026", "24/08/2026", "28/08/2026"),
-    25: ("22/08/2026", "24/08/2026", "29/08/2026"),
-}
 VALID_TASKS = {
     "1.1",
     "1.2",
@@ -535,9 +508,12 @@ def validate_block(block: int, errors: list[str]) -> tuple[dict[str, Path], list
         errors.append(f"{chapter.relative_to(ROOT)}: H1 fora do padrão '# {code} —'")
     if not lab_text.startswith(f"# LAB {code} — "):
         errors.append(f"{lab.relative_to(ROOT)}: H1 fora do padrão '# LAB {code} —'")
-    route_fragment = f"Roteiro_de_Aulas_por_Dia_SAA-C03.md#{code.casefold()}"
-    if route_fragment not in chapter_text:
-        errors.append(f"{chapter.relative_to(ROOT)}: link ausente para o roteiro {code}")
+    require_terms(
+        chapter_text,
+        chapter,
+        (("Checkpoint de arquitetura",), ("Resposta comentada",)),
+        errors,
+    )
 
     # B01–B04 são módulos introdutórios deliberadamente mais curtos. A partir
     # de B05, todos os capítulos e laboratórios seguem o contrato editorial
@@ -548,7 +524,7 @@ def validate_block(block: int, errors: list[str]) -> tuple[dict[str, Path], list
             chapter,
             (
                 ("Objetivos de aprendizagem",),
-                ("Como estudar", "Aulas deste bloco"),
+                ("Roteiro de leitura",),
                 ("Cenário resolvido",),
                 ("Tabela de decisão", "Comparação", "trade-off"),
                 ("Armadilhas",),
@@ -578,9 +554,8 @@ def validate_block(block: int, errors: list[str]) -> tuple[dict[str, Path], list
         (("D+2",), ("D+7",), ("Critério de encerramento",)),
         errors,
     )
-    for date in EXPECTED_DATES[block]:
-        if date not in checklist_text:
-            errors.append(f"{checklist.relative_to(ROOT)}: data esperada ausente ({date})")
+    if not re.search(r"^\*\*Datas reais:\*\* .*D\+2 .*D\+7 ", checklist_text, re.MULTILINE):
+        errors.append(f"{checklist.relative_to(ROOT)}: registro de datas reais ausente")
     for path, text in ((chapter, chapter_text), (lab, lab_text), (answers, read_text(answers))):
         if not OFFICIAL_AWS_RE.search(text):
             errors.append(f"{path.relative_to(ROOT)}: nenhuma referência oficial AWS")
@@ -1104,7 +1079,7 @@ def validate_local_links(errors: list[str]) -> int:
     return checked
 
 
-def validate_schedule(errors: list[str]) -> None:
+def validate_original_schedule(errors: list[str]) -> None:
     path = ROOT / "02_Planejamento" / "Cronograma_Diario_SAA-C03.md"
     text = read_text(path)
     day_matches = list(re.finditer(r"^#### .+$", text, re.MULTILINE))
@@ -1120,6 +1095,29 @@ def validate_schedule(errors: list[str]) -> None:
         )
         if minutes != 180:
             errors.append(f"cronograma: {match.group(0)} soma {minutes} minutos")
+
+
+def validate_daily_study(blocks: list[dict[str, Path]], errors: list[str]) -> None:
+    path = ROOT / "02_Planejamento" / "Estudo_Dia_a_Dia_SAA-C03.md"
+    text = read_text(path)
+    days = list(re.finditer(r"^### Dia (\d{2}) — .+$", text, re.MULTILINE))
+    if [int(match.group(1)) for match in days] != list(range(1, 33)):
+        errors.append("estudo dia a dia: esperado Dia 01 a Dia 32 em sequência")
+        return
+    if len(blocks) != 25:
+        return
+    for day, block in enumerate(blocks):
+        section = text[days[day].end() : days[day + 1].start()]
+        for material in block.values():
+            if material.name not in section:
+                errors.append(
+                    f"estudo dia a dia: Dia {day + 1:02d} sem link para {material.name}"
+                )
+    for day, simulator in ((27, "SIM-A"), (29, "SIM-B"), (31, "SIM-C")):
+        section = text[days[day - 1].end() : days[day].start()]
+        for file in ("Questoes.md", "Relatorio.md", "Gabarito.md"):
+            if f"Simulados/{simulator}/{file}" not in section:
+                errors.append(f"estudo dia a dia: Dia {day} sem {simulator}/{file}")
 
 
 def validate_indexes(blocks: list[dict[str, Path]], errors: list[str]) -> None:
@@ -1196,7 +1194,8 @@ def main() -> int:
     matrix = validate_competency_matrix(records, errors)
     simulators = validate_simulators(errors)
     local_links = validate_local_links(errors)
-    validate_schedule(errors)
+    validate_original_schedule(errors)
+    validate_daily_study(blocks, errors)
     if len(blocks) == 25:
         validate_indexes(blocks, errors)
     text_files = validate_text_files(errors)

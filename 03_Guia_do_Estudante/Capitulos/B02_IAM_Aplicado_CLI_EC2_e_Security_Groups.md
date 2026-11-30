@@ -1,10 +1,6 @@
 # B02 — IAM aplicado, AWS CLI, EC2 e security groups
 
-**Data planejada:** 27/07/2026  
 **Nível:** iniciante absoluto  
-**Comece pelas aulas da Udemy:** [roteiro B02 — aulas
-019–035](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b02);
-assista `019`, `022` e `025–035`, consulte `020–021` e pule `023–024`  
 **Domínios oficiais:** 1 — Design Secure Architectures; 3 — Design
 High-Performing Architectures; 4 — Design Cost-Optimized Architectures  
 **Tarefas principais:** 1.1 — Design secure access to AWS resources; 1.2 —
@@ -31,17 +27,11 @@ Ao terminar, você deverá conseguir:
 10. explicar por que security groups são stateful e contêm somente regras de
     permissão.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 19 — CLI no Windows | estudar e executar |
-| 20–21 — CLI no macOS/Linux | acelerar; os conceitos são os mesmos |
-| 22 — CLI hands-on | executar com credenciais temporárias |
-| 23–24 — AWS CloudShell | pular para a prova; opcional como ferramenta |
-| 25–30 — roles e IAM security tools | estudar integralmente |
-| 31 — AWS Budget | revisar a proteção criada no LAB B01 |
-| 32–35 — EC2, user data, tipos e security groups | estudar integralmente |
+Separe identidade humana, identidade da aplicação e regra de rede. As três respondem a perguntas diferentes.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 O guia oficial lista AWS CloudShell como fora do escopo. Isso não significa que
 o serviço seja inútil; significa apenas que não deve consumir tempo de
@@ -646,6 +636,17 @@ Responda sem consultar:
 - [Gabarito B02](../../04_Questoes_e_Revisoes/Blocos/B02_Gabarito.md)
 - [Revisões B02](../../06_Progresso/B02_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+Uma EC2 deve ler objetos em `s3://empresa-lab/entrada/` e o operador deve verificar pela CLI qual identidade está ativa. Que controles você usa?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Valide a sessão humana com `aws sts get-caller-identity`. Para o código, associe um instance profile com role confiável pelo EC2 e permita `s3:GetObject` em `arn:aws:s3:::empresa-lab/entrada/*`. Listagem, quando necessária, é `s3:ListBucket` no ARN do bucket com condição de prefixo. Security group controla o tráfego, e IAM autoriza a operação.
+
+</details>
+
 ## 19. Referências oficiais
 
 - [Install or update AWS CLI on Windows](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
@@ -669,3 +670,5 @@ Responda sem consultar:
 - [Security group rules](https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html)
 
 **Referências verificadas em:** 24/07/2026.
+
+[Roteiro complementar da Udemy para B02 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b02).

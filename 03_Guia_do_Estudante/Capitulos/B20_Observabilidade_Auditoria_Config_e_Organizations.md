@@ -1,9 +1,6 @@
 # B20 — Observabilidade, auditoria, Config e introdução a Organizations
 
-**Data planejada:** 17/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B20 — aulas 264–282](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b20); Nenhuma aula é pulada.<br>
-**Quizzes:** Q21<br>
 **Domínios oficiais:** 1 — Secure; 2 — Resilient<br>
 **Tarefas:** 1.2 e 2.2 principais; 1.3, 2.1 e 1.1 secundárias<br>
 **Pré-requisito:** B19 — analytics, streaming e AI/ML
@@ -21,16 +18,11 @@
 9. Explicar Event history e trail.
 10. Reconhecer Organizations, root, OU e accounts.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 264–275 | CloudWatch e EventBridge; prática limitada a leitura |
-| 276–281 | CloudTrail, Config e comparação; alta prioridade |
-| 282 | Organizations; introdução, aprofundamento no B21 |
-| Q21 | Fazer após recuperação ativa |
+Transforme o relato de incidente em três perguntas diferentes.
 
-Use as aulas para o primeiro mapa, este capítulo para consolidar decisões, o laboratório para praticar e as questões para diagnosticar lacunas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Vocabulário essencial
 
@@ -370,6 +362,17 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - Operação gerenciada reduz tarefas, mas não remove responsabilidade.
 - Os simulados combinam estes conceitos.
 
+## Checkpoint de arquitetura
+
+O dashboard ficou fora do ar logo depois de uma mudança em regra de rede. Como descobrir quando a latência subiu, quem chamou a API e como a configuração mudou?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use CloudWatch para métricas/logs e horário dos sintomas, CloudTrail para eventos de API e identidade, e AWS Config para histórico de configuração se a gravação já estava habilitada e cobria o recurso.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [CloudWatch concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
@@ -395,3 +398,5 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - [Questões B20](../../04_Questoes_e_Revisoes/Blocos/B20_Questoes.md)
 - [Gabarito B20](../../04_Questoes_e_Revisoes/Blocos/B20_Gabarito.md)
 - [Checklist e revisões B20](../../06_Progresso/B20_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B20 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b20).

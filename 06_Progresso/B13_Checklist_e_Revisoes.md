@@ -1,15 +1,13 @@
 # B13 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 08/08/2026<br>
-**D+2:** 10/08/2026<br>
-**D+7:** 15/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** Snow, FSx, Storage Gateway, Transfer Family e DataSync
 
 ## 1. Estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b13) | 172–181 e Q13 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B13_Storage_Hibrido_FSx_DataSync_Transfer_e_Snow.md) | reconstruir matriz de decisão | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B13_Desenho_de_Migracao_e_Storage_Hibrido.md) | diagrama, cálculo e zero recursos | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B13_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -33,7 +31,7 @@
 - [ ] custos ociosos identificados;
 - [ ] inventário final igual ao inicial.
 
-## 2. D+2 — 10/08/2026
+## 2. D+2
 
 Sem consulta, em até 10 minutos:
 
@@ -56,7 +54,7 @@ Sem consulta, em até 10 minutos:
 
 **Resultado:** ____ / 6
 
-## 3. D+7 — 15/08/2026
+## 3. D+7
 
 Uma empresa tem shares SMB/AD, render farm sobre S3, parceiros SFTP, software de
 backup VTL e 100 TB em NFS para migrar. Responda:

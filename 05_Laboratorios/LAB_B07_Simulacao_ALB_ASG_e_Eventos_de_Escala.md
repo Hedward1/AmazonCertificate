@@ -1,6 +1,6 @@
 # LAB B07 — Simulação ALB + ASG e eventos de escala
 
-**Tempo:** 30 min · **Aulas:** 80–86 · **Modo:** diagrama/read-only · **Custo:** USD 0,00<br>
+**Tempo:** 30 min · **Modo:** diagrama/read-only · **Custo:** USD 0,00<br>
 **Capítulo:** [B07](../03_Guia_do_Estudante/Capitulos/B07_TLS_ACM_Deregistration_e_Auto_Scaling.md)
 
 ## 1. Resultado esperado

@@ -1,16 +1,13 @@
 # B12 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 07/08/2026<br>
-**D+2:** 09/08/2026 cairia no domingo; revisão transferida para **10/08/2026**<br>
-**D+7:** 14/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** S3 encryption e proteção, CloudFront e Global Accelerator
 
 ## 1. Conclusão do estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B12](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b12) | concluir 150–171 | [ ] |
-| Quizzes Q11–Q12 | responder e registrar somente resultado/erros | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B12_S3_Seguranca_CloudFront_e_Global_Accelerator.md) | explicar decisões sem consulta | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B12_S3_Presigned_URL_CORS_e_Arquitetura_Global.md) | URL temporária, bucket privado e cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B12_Questoes.md) | responder 10 antes do gabarito | [ ] |
@@ -60,7 +57,7 @@ Sem reler, em até 10 minutos:
 
 **Resultado D+2:** ____ / 6
 
-## 3. D+7 — 14/08/2026
+## 3. D+7
 
 ### Cenário
 

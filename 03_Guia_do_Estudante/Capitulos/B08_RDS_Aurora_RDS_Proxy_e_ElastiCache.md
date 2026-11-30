@@ -1,8 +1,6 @@
 # B08 — RDS, Aurora, RDS Proxy e ElastiCache
 
-**Data planejada:** 03/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas:** [roteiro B08 — aulas 087–100](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b08); faça `Q06`<br>
 **Domínios:** 1 — Secure; 2 — Resilient; 3 — High-Performing; 4 — Cost-Optimized<br>
 **Tarefas principais:** 3.3 — Determine high-performing database solutions; 2.2 — Design highly available and/or fault-tolerant architectures<br>
 **Secundárias:** 1.3 e 4.3<br>
@@ -25,21 +23,11 @@ Ao terminar, você deverá conseguir:
 11. reconhecer portas sem usá-las como único controle de segurança;
 12. identificar custos e executar cleanup correto.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 87 | modelo administrado do RDS e motores |
-| 88 | alta prioridade: read replica versus Multi-AZ |
-| 89 | walkthrough; não crie sem estimativa aceita |
-| 90 | RDS Custom somente quando acesso ao SO/database é requisito |
-| 91–93 | Aurora, endpoints, replicas e Serverless v2 |
-| 94 | backup, restore e monitoring |
-| 95 | rede, IAM, KMS e autenticação |
-| 96 | pooling com RDS Proxy |
-| 97–99 | ElastiCache e padrões de cache |
-| 100 | portas como vocabulário operacional |
-| Q06 | fazer antes das questões autorais |
+Identifique se o sintoma é perda do writer, saturação de leitura ou excesso de conexões.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Modelo mental do RDS
 
@@ -259,3 +247,16 @@ sessões compartilhadas; recuperação às 14:37; acesso ao SO do Oracle.
 - [RDS backup and restore](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_CommonTasks.BackupRestore.html)
 - [RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)
 - [ElastiCache use cases](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/elasticache-use-cases.html)
+
+## Checkpoint de arquitetura
+
+Uma API serverless abre muitas conexões ao PostgreSQL e os dashboards competem com a escrita. São aceitáveis segundos de atraso no BI.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Avalie RDS Proxy para reutilizar conexões da API e uma réplica de leitura para as consultas que toleram atraso. Para disponibilidade do writer, avalie a implantação Multi-AZ adequada. Cada recurso resolve uma restrição diferente.
+
+</details>
+
+[Roteiro complementar da Udemy para B08 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b08).

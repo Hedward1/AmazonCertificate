@@ -1,7 +1,6 @@
 # LAB B09 — Observação DNS e cenários Route 53
 
 **Tempo:** 40 minutos<br>
-**Aulas:** 101–110<br>
 **Capítulo:** [B09](../03_Guia_do_Estudante/Capitulos/B09_DNS_Route53_Records_TTL_e_Routing.md)<br>
 **Modo:** consultas públicas + diagramas, sem recursos AWS<br>
 **Custo:** USD 0,00

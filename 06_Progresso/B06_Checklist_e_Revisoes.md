@@ -1,13 +1,10 @@
 # B06 — Checklist e revisões D+2/D+7
 
-**Inicial:** 31/07/2026<br>
-**D+2 nominal:** 02/08/2026 — domingo, sem estudo<br>
-**D+2 executado:** 03/08/2026 (atrasado conforme cronograma)<br>
-**D+7:** 07/08/2026
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 
 ## Estudo inicial
 
-- [ ] assistir [aulas 72–79](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b06);
 - [ ] concluir [capítulo](../03_Guia_do_Estudante/Capitulos/B06_ALB_NLB_GWLB_Target_Groups_e_Cross_Zone.md);
 - [ ] entregar [LAB](../05_Laboratorios/LAB_B06_Projeto_ALB_NLB_GWLB_Multi_AZ.md) sem criar recursos;
 - [ ] responder [10 questões](../04_Questoes_e_Revisoes/Blocos/B06_Questoes.md) antes do [gabarito](../04_Questoes_e_Revisoes/Blocos/B06_Gabarito.md);
@@ -28,7 +25,7 @@
 - [ ] inventários inicial e final iguais;
 - [ ] nenhuma tela de criação concluída.
 
-## D+2 — 03/08/2026
+## D+2
 
 Em 10 minutos, sem consulta: desenhe listener/rule/TG/health check; escolha ALB/NLB/GWLB em quatro cenários; explique source IP no ALB, stickiness, deregistration e cross-zone.<br>
 **Resultado:** ____/7. **Ponto fraco:** ____________________.
@@ -43,7 +40,7 @@ Em 10 minutos, sem consulta: desenhe listener/rule/TG/health check; escolha ALB/
 | stickiness/draining | | | |
 | cross-zone | | | |
 
-## D+7 — 07/08/2026
+## D+7
 
 Projete um endpoint web por host/path, um serviço UDP com IP fixo e uma camada de inspeção. Para cada um, escolha balanceador, health check, duas AZs, SG/rotas, cross-zone e cleanup.<br>
 **Resultado:** ____/8. **Tempo:** ____ min.

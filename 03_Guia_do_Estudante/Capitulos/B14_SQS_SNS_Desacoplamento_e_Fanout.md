@@ -1,7 +1,5 @@
 # B14 — SQS, SNS, desacoplamento e fan-out
 
-**Data planejada:** 10/08/2026<br>
-**Comece pelas aulas:** [roteiro B14 — aulas 182–190](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b14); o quiz fica para B15<br>
 **Domínio principal:** 2 — Design Resilient Architectures<br>
 **Tarefa principal:** 2.1 — Design scalable and loosely coupled architectures<br>
 **Tarefas secundárias:** 3.2 e 3.5<br>
@@ -22,18 +20,11 @@ Ao concluir, você deverá:
 9. aplicar SNS→múltiplas filas SQS para fan-out durável;
 10. prever encryption, policies, métricas, custos e cleanup.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Decisão a recuperar |
-|---|---|
-| 182 | síncrono versus assíncrono; fila versus pub/sub |
-| 183–184 | SQS Standard, producer, consumer, receive e delete |
-| 185 | visibility timeout e redelivery |
-| 186 | long polling e custo de requests vazios |
-| 187 | FIFO, message group e deduplication |
-| 188 | backlog como sinal de Auto Scaling |
-| 189 | SNS e múltiplos subscribers |
-| 190 | fan-out SNS→SQS |
+Identifique quantos consumidores independentes precisam receber cada evento e como lidam com repetição.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 Atualização útil: a documentação atual permite mensagens SQS de até **1 MiB**.
 Não use um número antigo do curso para decidir arquitetura. Para payloads muito
@@ -271,6 +262,17 @@ escala? qual policy autoriza o publisher? o que será excluído?
 - [Checklist B14](../../06_Progresso/B14_Checklist_e_Revisoes.md)
 - Próximo: B15 — Kinesis, Firehose, MQ e ECS.
 
+## Checkpoint de arquitetura
+
+Cada pedido precisa disparar faturamento e logística de forma independente. Um erro no faturamento não pode bloquear a logística.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use SNS com uma fila SQS por consumidor. Configure DLQ e retentativas por fila e torne os consumidores idempotentes. Em SQS, exclua a mensagem depois de processá-la com sucesso. Se a ordem por pedido for obrigatória, avalie SNS/SQS FIFO com grupos adequados.
+
+</details>
+
 ## 14. Referências oficiais
 
 - [SQS visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)
@@ -278,3 +280,5 @@ escala? qual policy autoriza o publisher? o que será excluído?
 - [SQS FIFO](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-fifo-queues.html)
 - [SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)
 - [SNS fan-out para SQS](https://docs.aws.amazon.com/sns/latest/dg/sns-sqs-as-subscriber.html)
+
+[Roteiro complementar da Udemy para B14 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b14).

@@ -1,9 +1,6 @@
 # B25 — CloudFormation, operações, custos, Well-Architected e fechamento
 
-**Data planejada:** 22/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B25 — aulas 367–385 e 387–388](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b25); Consulte 386 e 389–393; pule 394–396. Não abra o practice exam.<br>
-**Quizzes:** Q27 e Q28<br>
 **Domínios oficiais:** Todos, com ênfase em 2 — Resilient e 4 — Cost-Optimized<br>
 **Tarefas:** 2.2 e 4.2 principais; revisão integrada<br>
 **Pré-requisito:** B24 — DR e migração
@@ -21,20 +18,11 @@
 9. Usar Trusted Advisor corretamente.
 10. Concluir auditoria sem abrir practice exam.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 367–381 | CloudFormation, SSM, custos e serviços complementares |
-| Q27 | Fazer após recuperação |
-| 382–385 | Well-Architected, Trusted Advisor e arquiteturas |
-| Q28 | Fazer após recuperação |
-| 386 e 389–393 | Consultar perto da prova |
-| 387–388 | Checkpoint e exam tips |
-| 394–396 | Pular |
-| Practice exam | Reservado ao evento Practice Udemy de 28/08; não confundir com o `SIM-B` autoral versionado |
+Associe a otimização proposta ao medidor de custo e à forma de operar o ambiente.
 
-Use aulas, capítulo, laboratório e questões nessa ordem. Não copie credenciais nem crie recursos pagos para reproduzir telas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ### Classificação da atualização do Amazon Pinpoint
 
@@ -231,9 +219,8 @@ Trusted Advisor produz checks e recomendações.
 Cobertura do Trusted Advisor depende do plano.
 ### 5.46 Ponto 46
 
-Practice exam fica inédito até o evento Practice Udemy de 28/08. O `SIM-B`
-autoral está versionado como tentativa extra posterior ou substituto se a Udemy
-estiver indisponível; não abra suas questões, gabarito ou banco antes do uso.
+A fase de consolidação usa SIM-A, SIM-B e SIM-C. Abra somente o caderno
+de questões até concluir cada tentativa e registrar as respostas.
 
 ### Cápsula de decisão — AWS Compute Optimizer
 
@@ -394,6 +381,17 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - Custo inclui recursos ociosos.
 - Simulados integram blocos.
 
+## Checkpoint de arquitetura
+
+Um pipeline parou de executar, mas a fatura continua crescendo. Qual evidência você procura e como evitar recorrência?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use Cost Explorer ou relatórios de custo para localizar serviço, Region e tipo de uso. Compare com inventário de volumes, snapshots, endereços e logs. Se confirmar propriedade e possibilidade de remoção, faça cleanup e ajuste retenção e infraestrutura como código. Confirme depois se o novo consumo caiu.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [CloudFormation concepts](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-whatis-concepts.html)
@@ -420,3 +418,5 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - [Questões B25](../../04_Questoes_e_Revisoes/Blocos/B25_Questoes.md)
 - [Gabarito B25](../../04_Questoes_e_Revisoes/Blocos/B25_Gabarito.md)
 - [Checklist e revisões B25](../../06_Progresso/B25_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B25 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b25).

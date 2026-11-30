@@ -1,8 +1,7 @@
 # B02 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 27/07/2026  
-**D+2:** 29/07/2026  
-**D+7:** 03/08/2026  
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** AWS CLI, IAM roles e auditoria, Budgets, EC2, user data, instance
 types e security groups
 
@@ -10,8 +9,6 @@ types e security groups
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B02](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b02) | executar Windows/CLI; acelerar macOS/Linux; pular CloudShell para a prova | [ ] |
-| Quiz da seção 4 | fazer na Udemy e registrar apenas resultado/erros | [ ] |
 | [Capítulo B02](../03_Guia_do_Estudante/Capitulos/B02_IAM_Aplicado_CLI_EC2_e_Security_Groups.md) | explicar os dez objetivos sem consulta | [ ] |
 | [Laboratório B02](../05_Laboratorios/LAB_B02_CLI_Roles_e_Auditoria_IAM.md) | validar identidade, role e auditoria; concluir logout | [ ] |
 | [Questões B02](../04_Questoes_e_Revisoes/Blocos/B02_Questoes.md) | responder as 10 antes do gabarito | [ ] |
@@ -21,14 +18,13 @@ types e security groups
 
 ### Resultado inicial
 
-- **Quiz da Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Respostas com confiança baixa:** ____
 - **Tempo das questões:** ____ minutos
 - **Tópico mais fraco:**
 - **Regra que preciso recuperar:**
 
-## 2. D+2 — 29/07/2026
+## 2. D+2
 
 Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 
@@ -58,7 +54,7 @@ Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 - **Resultado:** ____ / 8
 - **Erros reabertos:**
 
-## 3. D+7 — 03/08/2026
+## 3. D+7
 
 Resolva o cenário sem consultar. Use no máximo 12 minutos.
 

@@ -3,8 +3,6 @@
 **Nível:** iniciante absoluto  
 **Sistema local:** Windows com navegador e PowerShell  
 **Tempo líquido:** 30 minutos  
-**Aulas relacionadas:** 47–60, com foco em endereçamento EC2, ENIs,
-placement groups, hibernação, EBS, snapshots e AMIs  
 **Capítulo relacionado:** [B04 — IPs, ENIs, placement groups, hibernação,
 EBS, snapshots e AMIs](../03_Guia_do_Estudante/Capitulos/B04_IPs_ENI_Placement_Hibernation_EBS_Snapshots_e_AMI.md)  
 **Domínios oficiais:** 2 — Design Resilient Architectures; 3 — Design

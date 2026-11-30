@@ -1,7 +1,6 @@
 # LAB B10 — Failover, DNS híbrido e Elastic Beanstalk
 
 **Tempo:** 20 minutos<br>
-**Aulas:** 111–127<br>
 **Capítulo:** [B10](../03_Guia_do_Estudante/Capitulos/B10_Route53_Avancado_Arquiteturas_Classicas_e_Beanstalk.md)<br>
 **Modo:** diagrama e console read-only<br>
 **Custo:** USD 0,00 causado pelo laboratório

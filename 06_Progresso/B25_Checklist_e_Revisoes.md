@@ -1,15 +1,13 @@
 # B25 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 22/08/2026<br>
-**D+2:** 24/08/2026<br>
-**D+7:** 29/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** CloudFormation, operações, custos e Well-Architected
 
 ## 1. Conclusão do estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B25](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b25) | 367–385 e 387–388; consultar 386/389–393; pular 394–396; não abrir practice exam | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B25_CloudFormation_Operacoes_Custos_e_Well_Architected.md) | explicar objetivos sem consulta | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B25_Auditoria_Final_de_Custos_e_Cleanup.md) | executar dentro do custo e validar cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B25_Questoes.md) | responder 10 antes do gabarito | [ ] |
@@ -19,7 +17,6 @@
 
 ### Resultado inicial
 
-- **Quiz Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Confiança baixa:** ____
 - **Tempo:** ____ minutos
@@ -39,7 +36,7 @@
 - [ ] cleanup concluído;
 - [ ] sessão encerrada.
 
-## 2. D+2 — 24/08/2026
+## 2. D+2
 
 Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 
@@ -70,7 +67,7 @@ Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 - **Próxima ação:**
 - **Recurso residual:** nenhum / investigar
 
-## 3. D+7 — 29/08/2026
+## 3. D+7
 
 Resolva em inglês quando possível, sem consultar. Use no máximo 15 minutos.
 
