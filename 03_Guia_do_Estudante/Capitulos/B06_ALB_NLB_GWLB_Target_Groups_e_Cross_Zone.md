@@ -1,7 +1,5 @@
 # B06 — ALB, NLB, GWLB, target groups e cross-zone
 
-**Data planejada:** 31/07/2026<br>
-**Comece pelas aulas:** [roteiro B06 — aulas 072–079](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b06); não há quiz neste bloco<br>
 **Domínios:** 2 — Resilient Architectures; 3 — High-Performing Architectures; 4 — Cost-Optimized Architectures<br>
 **Tarefa principal:** 3.4 — Determine high-performing and/or scalable network architectures<br>
 **Secundárias:** 3.2, 2.2 e 4.2<br>
@@ -22,15 +20,11 @@ Mais especificamente, você deverá conseguir:
 7. explicar afinidade e externalização de estado;
 8. projetar drenagem e cleanup de recursos independentes.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 72–74 | ALB, listeners, rules e target groups |
-| 75–76 | NLB, desempenho L4 e IPs estáticos |
-| 77 | GWLB e appliances transparentes |
-| 78 | sticky sessions e estado |
-| 79 | distribuição cross-zone e defaults atuais |
+Identifique primeiro o protocolo e depois o tipo de decisão que o balanceador deve tomar.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Modelo mental
 
@@ -204,3 +198,16 @@ Perguntas finais:
 - [Network Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)
 - [Gateway Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/gateway/introduction.html)
 - [ALB target-group attributes](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-target-group-attributes.html)
+
+## Checkpoint de arquitetura
+
+A aplicação deve enviar `/api` e `/relatorios` para grupos diferentes. Uma segunda carga recebe TCP e exige IP estático por AZ habilitada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use ALB com regras por caminho para HTTP(S) e NLB para TCP com IP estático por AZ. GWLB atende inserção de appliances de rede. Avalie health checks e distribuição de targets por AZ em ambos os desenhos.
+
+</details>
+
+[Roteiro complementar da Udemy para B06 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b06).

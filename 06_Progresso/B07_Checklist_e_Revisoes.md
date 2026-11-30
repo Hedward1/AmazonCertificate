@@ -1,16 +1,16 @@
 # B07 — Checklist e revisões D+2/D+7
 
-**Inicial:** 01/08/2026 · **D+2:** 03/08/2026 · **D+7:** 08/08/2026
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 
 ## Inicial
 
-- [ ] [aulas 80–86 e Q05](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b07);
 - [ ] [capítulo](../03_Guia_do_Estudante/Capitulos/B07_TLS_ACM_Deregistration_e_Auto_Scaling.md);
 - [ ] [LAB](../05_Laboratorios/LAB_B07_Simulacao_ALB_ASG_e_Eventos_de_Escala.md) com zero recursos;
 - [ ] [questões](../04_Questoes_e_Revisoes/Blocos/B07_Questoes.md) antes do [gabarito](../04_Questoes_e_Revisoes/Blocos/B07_Gabarito.md);
 - [ ] mini-simulado semanal B01–B07 e três lacunas no Caderno de Erros.
 
-**Q05:** ____%; **autorais:** ____/10; **mini-simulado:** ____/____; **tempo:** ____; **lacunas:** ____________________.
+**Autorais:** ____/10; **mini-simulado:** ____/____; **tempo:** ____; **lacunas:** ____________________.
 
 ### Evidência mínima
 
@@ -25,7 +25,7 @@
 - [ ] plano de refresh e rollback;
 - [ ] inventário final sem recursos B07.
 
-## D+2 — 03/08/2026
+## D+2
 
 Sem consulta: desenhe os dois trechos TLS; explique Region do certificado; compare warmup, grace period e deregistration; escolha target/step/scheduled/predictive para quatro frases; resolva min=2, desired=3, max=6 após scale-out +2.<br>
 **Resultado:** ____/7.
@@ -40,7 +40,7 @@ Sem consulta: desenhe os dois trechos TLS; explique Region do certificado; compa
 | limites ASG | | | |
 | cleanup | | | |
 
-## D+7 — 08/08/2026
+## D+7
 
 Projete API stateless Multi-AZ com TLS, ALB e ASG para pico semanal previsível e variação imprevisível. Inclua métricas, valores min/desired/max, warmup, health check, deployment e custos residuais.<br>
 **Resultado:** ____/8; **tempo:** ____.

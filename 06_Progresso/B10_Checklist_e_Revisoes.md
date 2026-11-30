@@ -1,13 +1,11 @@
 # B10 — Checklist e revisões D+2/D+7
 
-**Inicial:** 05/08/2026<br>
-**D+2:** 07/08/2026<br>
-**D+7:** 12/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** Route 53 avançado, DNS híbrido, arquiteturas e Beanstalk
 
 ## 1. Estudo inicial
 
-- [ ] [aulas 111–127 + Q07/Q08](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b10);
 - [ ] [capítulo](../03_Guia_do_Estudante/Capitulos/B10_Route53_Avancado_Arquiteturas_Classicas_e_Beanstalk.md);
 - [ ] [LAB](../05_Laboratorios/LAB_B10_Failover_DNS_Hibrido_e_Beanstalk.md) sem criação;
 - [ ] [questões](../04_Questoes_e_Revisoes/Blocos/B10_Questoes.md) antes do [gabarito](../04_Questoes_e_Revisoes/Blocos/B10_Gabarito.md);
@@ -28,7 +26,7 @@
 - [ ] recursos subjacentes/custos;
 - [ ] inventário inalterado.
 
-## 2. D+2 — 07/08/2026
+## 2. D+2
 
 Sem consulta:
 
@@ -54,7 +52,7 @@ Sem consulta:
 
 **Resultado:** ____/8. **Erro reaberto:** ____________________.
 
-## 3. D+7 — 12/08/2026
+## 3. D+7
 
 Projete aplicação global com failover, conteúdo por país, DNS híbrido on-prem e
 web tier Beanstalk Multi-AZ. Inclua health, TTL, state, backup, deployment e

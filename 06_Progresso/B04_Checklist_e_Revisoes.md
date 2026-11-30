@@ -1,8 +1,7 @@
 # B04 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 29/07/2026  
-**D+2:** 31/07/2026  
-**D+7:** 05/08/2026  
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** endereçamento do EC2, ENIs, placement groups, hibernação, EBS,
 snapshots e AMIs
 
@@ -10,8 +9,6 @@ snapshots e AMIs
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B04](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b04) | concluir 47–60 e usar o tratamento indicado no capítulo | [ ] |
-| Quiz da seção 6 | fazer na Udemy e registrar somente resultado e erros | [ ] |
 | [Capítulo B04](../03_Guia_do_Estudante/Capitulos/B04_IPs_ENI_Placement_Hibernation_EBS_Snapshots_e_AMI.md) | explicar os objetivos sem consulta | [ ] |
 | [Laboratório B04](../05_Laboratorios/LAB_B04_Inventario_EC2_ENI_EBS_e_AMI.md) | concluir o inventário read-only e confirmar zero mudanças | [ ] |
 | [Questões B04](../04_Questoes_e_Revisoes/Blocos/B04_Questoes.md) | responder as 10 antes de abrir o gabarito | [ ] |
@@ -21,7 +18,6 @@ snapshots e AMIs
 
 ### Resultado inicial
 
-- **Quiz da Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Respostas com confiança baixa:** ____
 - **Tempo das questões:** ____ minutos
@@ -43,7 +39,7 @@ snapshots e AMIs
 - [ ] inventário final comparado ao inicial;
 - [ ] sessão da CLI encerrada.
 
-## 2. D+2 — 31/07/2026
+## 2. D+2
 
 Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 
@@ -79,7 +75,7 @@ Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 - **Erros reabertos:**
 - **Recursos B04 ainda iguais ao inventário inicial:** sim / não / não se aplica
 
-## 3. D+7 — 05/08/2026
+## 3. D+7
 
 Resolva o cenário sem consultar. Use no máximo 12 minutos.
 

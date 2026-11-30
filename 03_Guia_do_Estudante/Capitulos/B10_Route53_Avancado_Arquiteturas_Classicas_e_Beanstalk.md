@@ -1,7 +1,5 @@
 # B10 — Route 53 avançado, arquiteturas clássicas e Elastic Beanstalk
 
-**Data planejada:** 05/08/2026<br>
-**Comece pelas aulas:** [roteiro B10 — aulas 111–127](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b10); faça `Q07` e `Q08`<br>
 **Domínios:** 2, 3 e 4<br>
 **Tarefas principais:** 2.2 — Design highly available and/or fault-tolerant architectures; 2.1 — Design scalable and loosely coupled architectures<br>
 **Secundárias:** 3.2, 3.4, 4.2 e 4.4<br>
@@ -24,22 +22,11 @@ Ao terminar, você deverá conseguir:
 11. comparar single-instance, load-balanced web e worker environment;
 12. identificar recursos e custos escondidos pelo serviço gerenciado.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 111–113 | health checks e failover, alta prioridade |
-| 114 | geolocation: localização/regra de conteúdo |
-| 115 | geoproximity: localização dos recursos e bias |
-| 116 | IP-based: CIDRs conhecidos |
-| 117 | multivalue: até oito respostas saudáveis |
-| 118 | registrar externo e delegação NS |
-| 119 | Resolver endpoints/rules híbridos |
-| 120 | cleanup; não remover domínio/zone sem ownership |
-| Q07 | quiz Route 53 |
-| 121–125 | arquiteturas clássicas e inicialização rápida |
-| 126–127 | Elastic Beanstalk; walkthrough sem criar environment |
-| Q08 | quiz de arquiteturas |
+Separe falha de resolução DNS, falha do endpoint e falha dos dados que ele usa.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Health checks
 
@@ -278,3 +265,16 @@ mesmo poucos minutos podem criar múltiplos recursos e dependências.
 - [Route 53 Resolver endpoints](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver.html)
 - [Elastic Beanstalk concepts](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/concepts.html)
 - [Beanstalk deployment policies](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.rolling-version-deploy.html)
+
+## Checkpoint de arquitetura
+
+Dois endpoints regionais operam ativo-passivo. Quando o primário falha, o secundário deve responder com os dados recuperados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Modele registros de failover e avaliação de saúde apropriada. Depois defina replicação ou restauração, teste promoção e valide RTO/RPO. O DNS muda o destino das novas resoluções. Clientes com cache e conexões abertas podem demorar a migrar.
+
+</details>
+
+[Roteiro complementar da Udemy para B10 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b10).

@@ -1,15 +1,13 @@
 # B16 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 12/08/2026<br>
-**D+2:** 14/08/2026<br>
-**D+7:** 19/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** ECR, EKS, Lambda, concurrency, SnapStart e edge
 
 ## 1. Conclusão inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b16) | 203–216 e Q15 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B16_ECR_EKS_Lambda_Concurrency_SnapStart_e_Edge.md) | explicar decisões sem consulta | [ ] |
 | [LAB](../05_Laboratorios/LAB_B16_Lambda_Minima_Logs_e_Cleanup.md) | executar, observar e limpar | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B16_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -35,7 +33,7 @@
 - [ ] edge functions comparadas;
 - [ ] function, log group e role removidos.
 
-## 2. D+2 — 14/08/2026
+## 2. D+2
 
 Sem consulta:
 
@@ -57,7 +55,7 @@ Sem consulta:
 
 **Resultado:** ____ / 6
 
-## 3. D+7 — 19/08/2026
+## 3. D+7
 
 Uma API tem funções de 500 ms, picos de 400 req/s e banco limitado a 100
 conexões. Outra rotina leva 30 min. A empresa usa containers e Kubernetes apenas

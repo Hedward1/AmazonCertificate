@@ -1,15 +1,13 @@
 # B14 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 10/08/2026<br>
-**D+2:** 12/08/2026<br>
-**D+7:** 17/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** SQS Standard/FIFO, visibility, long polling, DLQ, SNS e fan-out
 
 ## 1. Conclusão inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b14) | concluir 182–190; quiz fica no B15 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B14_SQS_SNS_Desacoplamento_e_Fanout.md) | explicar decisões sem consulta | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B14_SQS_SNS_Fanout_e_DLQ.md) | fan-out, redelivery, DLQ e cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B14_Questoes.md) | responder 10 antes do gabarito | [ ] |
@@ -38,7 +36,7 @@
 - [ ] backlog por worker foi calculado;
 - [ ] topic, subscriptions e filas foram excluídos.
 
-## 2. D+2 — 12/08/2026
+## 2. D+2
 
 Sem consultar, em até 10 minutos:
 
@@ -61,7 +59,7 @@ Sem consultar, em até 10 minutos:
 - **Resultado:** ____ / 6
 - **Erros reabertos:**
 
-## 3. D+7 — 17/08/2026
+## 3. D+7
 
 ### Cenário
 

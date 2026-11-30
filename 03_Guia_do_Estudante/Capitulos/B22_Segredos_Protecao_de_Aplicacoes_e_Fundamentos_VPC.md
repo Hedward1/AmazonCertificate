@@ -1,9 +1,6 @@
 # B22 — Segredos, proteção de aplicações e fundamentos de VPC
 
-**Data planejada:** 19/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B22 — aulas 301–326](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b22); Nenhuma aula é pulada.<br>
-**Quizzes:** Q23<br>
 **Domínios oficiais:** 1 — Secure; 3 — High-Performing<br>
 **Tarefas:** 1.2, 1.3 e 3.4 principais; 2.2 e 4.4 secundárias<br>
 **Pré-requisito:** B21 — IAM avançado e KMS
@@ -21,17 +18,11 @@
 9. Desenhar saída privada por NAT.
 10. Comparar security group e NACL.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 301–312 | Segredos, certificados e serviços de proteção |
-| 313–321 | CIDR, VPC, subnets, IGW e route tables |
-| 322–325 | Bastion e NAT instance; entender trade-offs |
-| 326 | NAT Gateway; estudar preço e não criar |
-| Q23 | Fazer ao final |
+Trace a rota do pacote, o controle de tráfego e a autorização para ler o objeto.
 
-Use as aulas para o primeiro mapa, este capítulo para consolidar decisões, o laboratório para praticar e as questões para diagnosticar lacunas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Vocabulário essencial
 
@@ -319,6 +310,17 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - Operação gerenciada reduz tarefas, mas não remove responsabilidade.
 - Os simulados combinam estes conceitos.
 
+## Checkpoint de arquitetura
+
+Uma instância em subnet privada acessa apenas S3 na mesma Region. Como fazer isso sem NAT Gateway?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Crie um gateway endpoint do S3 e associe-o à route table da subnet. Confira endpoint policy, IAM e bucket policy relevantes. A rota viabiliza a conexão. As policies determinam quais ações e recursos são autorizados.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html)
@@ -343,3 +345,5 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - [Questões B22](../../04_Questoes_e_Revisoes/Blocos/B22_Questoes.md)
 - [Gabarito B22](../../04_Questoes_e_Revisoes/Blocos/B22_Gabarito.md)
 - [Checklist e revisões B22](../../06_Progresso/B22_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B22 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b22).

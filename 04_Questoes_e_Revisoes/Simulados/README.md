@@ -12,9 +12,9 @@ estudante.
 
 | Simulado | Uso planejado | Questões | Relatório |
 |---|---|---|---|
-| SIM-A | 26/08 — tentativa agendada | [Iniciar](SIM-A/Questoes.md) | [Preencher](SIM-A/Relatorio.md) |
-| SIM-B | Extra após SIM-C ou substituto da Udemy | [Iniciar](SIM-B/Questoes.md) | [Preencher](SIM-B/Relatorio.md) |
-| SIM-C | 31/08 — tentativa e decisão de prontidão | [Iniciar](SIM-C/Questoes.md) | [Preencher](SIM-C/Relatorio.md) |
+| SIM-A | Dia 27 — diagnóstico cronometrado | [Iniciar](SIM-A/Questoes.md) | [Preencher](SIM-A/Relatorio.md) |
+| SIM-B | Dia 29 — medir transferência após a correção | [Iniciar](SIM-B/Questoes.md) | [Preencher](SIM-B/Relatorio.md) |
+| SIM-C | Dia 31 — ensaio final | [Iniciar](SIM-C/Questoes.md) | [Preencher](SIM-C/Relatorio.md) |
 
 <details>
 <summary><strong>Depois da tentativa: gabaritos e bancos estruturados</strong></summary>
@@ -48,13 +48,7 @@ informa que o exame contém questões de múltipla escolha e múltiplas resposta
 
 ## Ordem da fase final
 
-- **26/08 — SIM-A:** primeira tentativa autoral agendada.
-- **28/08 — Practice Udemy:** tentativa da plataforma; ela não é o SIM-B.
-- **31/08 — SIM-C:** segunda tentativa autoral agendada e decisão de prontidão.
-- **SIM-B:** tentativa adicional depois da correção do SIM-C, ou substituto
-  somente se o practice exam da Udemy estiver indisponível.
-
-Não execute Practice Udemy e SIM-B no mesmo dia.
+Siga o [plano dia a dia](../../02_Planejamento/Estudo_Dia_a_Dia_SAA-C03.md). Faça SIM-A, corrija por domínio, faça SIM-B e use os resultados para priorizar a revisão antes de SIM-C. Use as duas últimas provas inéditas consecutivas para avaliar sua prontidão.
 
 ## Organização
 
@@ -87,7 +81,7 @@ questões. Também rejeitam concentração previsível das letras corretas,
 conjuntos repetitivos em múltiplas respostas e excesso de alternativas
 corretas identificáveis apenas por serem as mais longas.
 
-## Practice exam da Udemy
+## Practice exam opcional da Udemy
 
 O practice exam reservado da Udemy não foi copiado, extraído nem reproduzido.
 A publicação deste diretório abrange somente SIM-A, SIM-B e SIM-C, produzidos

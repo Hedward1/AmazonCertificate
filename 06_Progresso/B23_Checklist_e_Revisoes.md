@@ -1,15 +1,13 @@
 # B23 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 20/08/2026<br>
-**D+2:** 22/08/2026<br>
-**D+7:** 27/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** redes avançadas, endpoints, híbrido e IPv6
 
 ## 1. Conclusão do estudo inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B23](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b23) | 327–345; Q24 somente no B24 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B23_Redes_Avancadas_e_Conectividade_Hibrida.md) | explicar objetivos sem consulta | [ ] |
 | [Laboratório](../05_Laboratorios/LAB_B23_Roteamento_VPC_e_Hibrido_em_Diagrama.md) | executar dentro do custo e validar cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B23_Questoes.md) | responder 10 antes do gabarito | [ ] |
@@ -19,7 +17,6 @@
 
 ### Resultado inicial
 
-- **Quiz Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Confiança baixa:** ____
 - **Tempo:** ____ minutos
@@ -39,7 +36,7 @@
 - [ ] cleanup concluído;
 - [ ] sessão encerrada.
 
-## 2. D+2 — 22/08/2026
+## 2. D+2
 
 Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 
@@ -70,7 +67,7 @@ Não releia antes da primeira tentativa. Use no máximo 12 minutos.
 - **Próxima ação:**
 - **Recurso residual:** nenhum / investigar
 
-## 3. D+7 — 27/08/2026
+## 3. D+7
 
 Resolva em inglês quando possível, sem consultar. Use no máximo 15 minutos.
 

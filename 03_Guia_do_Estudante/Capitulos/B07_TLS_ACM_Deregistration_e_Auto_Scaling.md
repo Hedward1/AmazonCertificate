@@ -1,6 +1,5 @@
 # B07 — TLS/ACM, deregistration e EC2 Auto Scaling
 
-**Data:** 01/08/2026 · **Aulas:** [080–086 + Q05](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b07)<br>
 **Domínios:** 2, 3 e 4 · **Tarefa principal:** 3.2 — Design high-performing and elastic compute solutions · **Secundárias:** 3.4, 2.2 e 4.2<br>
 **Pré-requisito:** [B06 — load balancers](B06_ALB_NLB_GWLB_Target_Groups_e_Cross_Zone.md)
 
@@ -19,15 +18,11 @@ Você também deverá conseguir:
 7. planejar rollout e rollback por versão do launch template;
 8. encontrar custos que o ASG não remove automaticamente.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 80–81 | certificados TLS e ACM |
-| 82 | connection draining/deregistration delay |
-| 83–84 | ASG, launch template, min/desired/max, integração ELB |
-| 85–86 | políticas, métricas, cooldown e warmup |
-| Q05 | quiz após as aulas |
+Distinga o pico de demanda da remoção planejada de uma instância.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. TLS e ACM
 
@@ -191,6 +186,17 @@ draining e encerramento.
 - [Checklist B07](../../06_Progresso/B07_Checklist_e_Revisoes.md)
 - Próximo: [B08](B08_RDS_Aurora_RDS_Proxy_e_ElastiCache.md)
 
+## Checkpoint de arquitetura
+
+Após um scale-in, usuários perdem requisições que já estavam em execução. O HTTPS termina no ALB. O que examinar?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Confira o deregistration delay do target group e o encerramento gracioso da aplicação. Defina tempo compatível com as requisições em andamento e avalie lifecycle hooks se a instância precisar de etapas adicionais antes de encerrar. O certificado no listener HTTPS atende a outra parte do desenho.
+
+</details>
+
 ## 16. Referências oficiais
 
 - [ACM concepts](https://docs.aws.amazon.com/acm/latest/userguide/acm-concepts.html)
@@ -200,3 +206,5 @@ draining e encerramento.
 - [Target tracking](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html)
 - [Scheduled scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html)
 - [Default instance warmup](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-default-instance-warmup.html)
+
+[Roteiro complementar da Udemy para B07 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b07).

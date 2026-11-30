@@ -1,7 +1,5 @@
 # B15 — Streaming, Amazon MQ e Amazon ECS
 
-**Data planejada:** 11/08/2026<br>
-**Comece pelas aulas:** [roteiro B15 — aulas 191–202](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b15); faça o quiz `Q14`<br>
 **Domínios:** 2 — Resilient Architectures; 3 — High-Performing Architectures<br>
 **Tarefas principais:** 2.1, 3.2 e 3.5<br>
 **Pré-requisito:** B14 — SQS/SNS e desacoplamento
@@ -21,18 +19,11 @@ Ao concluir, você deverá:
 9. separar task role de task execution role;
 10. prever scaling, custo, observabilidade e cleanup.
 
-## 2. Aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 191 | revisar SNS hands-on e policies |
-| 192–193 | Kinesis Data Streams, shards e consumers |
-| 194–195 | Amazon Data Firehose, buffers e destinos |
-| 196 | matriz SQS/SNS/Kinesis |
-| 197 | Amazon MQ e compatibilidade ActiveMQ/RabbitMQ |
-| 198 | imagem versus container; Docker como fundamento |
-| 199–201 | ECS cluster, task definition, task e service |
-| 202 | Service Auto Scaling |
+Decida se o consumidor precisa reprocessar o histórico ou apenas entregar eventos a um destino.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 **Nome atual:** o serviço antes chamado *Kinesis Data Firehose* é **Amazon Data
 Firehose**. O curso pode manter o nome antigo; as decisões arquiteturais
@@ -271,6 +262,17 @@ task definition/task/service/cluster, compare EC2/Fargate e enumere cleanup.
 - [Checklist B15](../../06_Progresso/B15_Checklist_e_Revisoes.md)
 - Próximo: B16 — ECR/EKS/Lambda e edge compute.
 
+## Checkpoint de arquitetura
+
+Um time precisa reexecutar as últimas horas de eventos com um consumidor novo. Outro fluxo só precisa carregar dados continuamente no S3.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Use Kinesis Data Streams com retenção adequada para replay. Data Firehose simplifica a entrega gerenciada ao S3, com buffer. Se o requisito dominante for compatibilidade com um broker legado, avalie Amazon MQ e o protocolo exigido.
+
+</details>
+
 ## 13. Referências oficiais
 
 - [Kinesis Data Streams](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)
@@ -281,3 +283,5 @@ task definition/task/service/cluster, compare EC2/Fargate e enumere cleanup.
 - [Containerizar e migrar aplicações com AWS App2Container](https://docs.aws.amazon.com/prescriptive-guidance/latest/containerize-java-a2c/introduction.html)
 - [Amazon ECS blue/green deployments](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-type-blue-green.html)
 - [Fargate ou Lambda — guia de decisão](https://docs.aws.amazon.com/pdfs/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.pdf)
+
+[Roteiro complementar da Udemy para B15 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b15).

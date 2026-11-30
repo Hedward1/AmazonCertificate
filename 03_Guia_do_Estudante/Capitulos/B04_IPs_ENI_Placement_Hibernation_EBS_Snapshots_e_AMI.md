@@ -1,10 +1,6 @@
 # B04 — IPs, ENIs, placement groups, hibernação, EBS, snapshots e AMIs
 
-**Data planejada:** 29/07/2026  
 **Nível:** iniciante absoluto  
-**Comece pelas aulas da Udemy:** [roteiro B04 — aulas
-047–060](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b04);
-assista `047–060` antes deste capítulo  
 **Domínios oficiais:** 2 — Design Resilient Architectures; 3 — Design
 High-Performing Architectures; 4 — Design Cost-Optimized Architectures  
 **Tarefas principais:** 2.2 — Design highly available and/or fault-tolerant
@@ -41,29 +37,14 @@ Ao terminar, você deverá conseguir:
 13. prever custos residuais de EBS, snapshots, AMIs e IPv4 público;
 14. resolver cenários que combinem rede, compute, storage e recuperação.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 47 — Private vs Public vs Elastic IP | estudar integralmente |
-| 48 — Private vs Public vs Elastic IP Hands On | acompanhar e reproduzir a tabela de ciclo de vida |
-| 49 — EC2 Placement Groups | alta prioridade para decisões de arquitetura |
-| 50 — EC2 Placement Groups Hands On | fazer o walkthrough sem criar recursos |
-| 51 — Elastic Network Interfaces (ENI) — Overview | estudar integralmente |
-| 52 — Elastic Network Interfaces (ENI) — Hands On | substituir criação por inventário read-only |
-| 53 — ENI — Extra Reading | ler o resumo deste capítulo e usar como consulta |
-| 54 — EC2 Hibernate | estudar integralmente |
-| 55 — EC2 Hibernate — Hands On | usar o filtro de compatibilidade, sem lançar instância |
-| 56 — EBS Overview | estudar integralmente |
-| 57 — EBS Hands On | observar o ciclo; a prática de criação ficará no B05 |
-| 58 — EBS Snapshots | estudar integralmente |
-| 59 — EBS Snapshots — Hands On | fazer em diagrama; criação e exclusão ficarão no B05 |
-| 60 — AMI Overview | estudar integralmente |
+Identifique o que é configuração da máquina, o que é interface de rede e o que é cópia de dados em determinado instante.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 O LAB B04 é intencionalmente read-only. O B03 já demonstrou o ciclo de vida de
-uma instância, e o B05 criará um volume e um snapshot de forma controlada. Criar
-recursos intermediários somente para repetir os cliques das aulas aumentaria o
-risco de cobrança sem melhorar a sequência didática.
+uma instância, e o B05 criará um volume e um snapshot de forma controlada. Use o inventário para associar interfaces e volumes aos recursos que os utilizam.
 
 ### Atualizações importantes em 2026
 
@@ -71,8 +52,7 @@ risco de cobrança sem melhorar a sequência didática.
   associados a instâncias em execução e os Elastic IPs.
 - A documentação atual apresenta também **precision time placement groups**.
   Eles atendem aplicações que precisam de fontes locais de tempo com precisão
-  de microssegundos. Não substituem cluster, partition ou spread e não fazem
-  parte das aulas 47–60.
+  de microssegundos. Cluster, partition e spread atendem a outros requisitos de posicionamento.
 - A hibernação precisa ser habilitada durante o lançamento. A documentação
   vigente limita a permanência contínua em hibernação a 60 dias.
 - Amazon Linux 2023 é a referência atual dos laboratórios. Amazon Linux 2
@@ -421,7 +401,7 @@ separação de poucas instâncias -> spread
 relógio local de alta precisão -> precision time
 ```
 
-As questões deste bloco priorizam as três estratégias ensinadas nas aulas.
+As questões deste bloco priorizam cluster, partition e spread.
 
 ### 7.5 Comparação
 
@@ -877,6 +857,17 @@ Responda sem consultar:
 - [Gabarito B04](../../04_Questoes_e_Revisoes/Blocos/B04_Gabarito.md)
 - [Revisões B04](../../06_Progresso/B04_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+Você tem um snapshot EBS e precisa recuperar seu conteúdo em uma instância de outra AZ da mesma Region. Qual sequência funciona?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Crie um volume novo a partir do snapshot na AZ da instância de destino e anexe o volume. Para lançar várias máquinas configuradas de forma semelhante, use uma AMI adequada. Uma ENI permanece vinculada à sua AZ.
+
+</details>
+
 ## 19. Referências oficiais
 
 - [EC2 instance IP addressing](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-instance-addressing.html)
@@ -902,3 +893,5 @@ Responda sem consultar:
 - [Deregister an AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/deregister-ami.html)
 
 **Referências verificadas em:** 24/07/2026.
+
+[Roteiro complementar da Udemy para B04 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b04).

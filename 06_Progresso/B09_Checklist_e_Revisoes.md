@@ -1,13 +1,11 @@
 # B09 — Checklist e revisões D+2/D+7
 
-**Inicial:** 04/08/2026<br>
-**D+2:** 06/08/2026<br>
-**D+7:** 11/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** DNS, Route 53, records, TTL, simple, weighted e latency
 
 ## 1. Estudo inicial
 
-- [ ] [aulas 101–110](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b09);
 - [ ] [capítulo](../03_Guia_do_Estudante/Capitulos/B09_DNS_Route53_Records_TTL_e_Routing.md);
 - [ ] [LAB](../05_Laboratorios/LAB_B09_Observacao_DNS_e_Cenarios_Route53.md) sem criação;
 - [ ] [questões](../04_Questoes_e_Revisoes/Blocos/B09_Questoes.md) antes do [gabarito](../04_Questoes_e_Revisoes/Blocos/B09_Gabarito.md);
@@ -28,7 +26,7 @@
 - [ ] custos recorrentes listados;
 - [ ] inventário inalterado.
 
-## 2. D+2 — 06/08/2026
+## 2. D+2
 
 Sem consulta:
 
@@ -52,7 +50,7 @@ Sem consulta:
 
 **Resultado:** ____/7. **Erro reaberto:** ____________________.
 
-## 3. D+7 — 11/08/2026
+## 3. D+7
 
 Projete DNS para `example.com` no ALB, canary 5%, usuários entre duas Regions e
 nome de banco privado. Inclua records, policies, TTL, health e custos.

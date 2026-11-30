@@ -1,7 +1,6 @@
 # LAB B06 — Projeto ALB, NLB e GWLB Multi-AZ
 
 **Tempo:** 50 minutos<br>
-**Aulas:** 72–79<br>
 **Capítulo:** [B06](../03_Guia_do_Estudante/Capitulos/B06_ALB_NLB_GWLB_Target_Groups_e_Cross_Zone.md)<br>
 **Modo:** console read-only + diagrama; **não criar load balancer**<br>
 **Custo esperado:** USD 0,00 causado pelo laboratório

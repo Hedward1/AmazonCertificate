@@ -1,15 +1,13 @@
 # B17 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 13/08/2026<br>
-**D+2:** 15/08/2026<br>
-**D+7:** 20/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** Lambda VPC, DynamoDB, API Gateway, Step Functions e Cognito
 
 ## 1. Conclusão inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b17) | 217–225 e Q16 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B17_Serverless_VPC_DynamoDB_API_Gateway_Step_Functions_e_Cognito.md) | decisões sem consulta | [ ] |
 | [LAB](../05_Laboratorios/LAB_B17_API_Serverless_Lambda_DynamoDB.md) | API 200/404 e cleanup | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B17_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -33,7 +31,7 @@
 - [ ] User/Identity Pools diferenciados;
 - [ ] API/function/table/log/role removidos.
 
-## 2. D+2 — 15/08/2026
+## 2. D+2
 
 1. Desenhe Lambda→RDS privado e internet.
 2. Modele PK/SK para clientes/pedidos.
@@ -53,7 +51,7 @@
 
 **Resultado:** ____ / 6
 
-## 3. D+7 — 20/08/2026
+## 3. D+7
 
 Uma API mobile usa usuários federados, acesso direto a S3, Lambda, banco privado
 e carrinho DynamoDB global. O pedido tem quatro etapas com compensação.

@@ -1,7 +1,6 @@
 # LAB B05 — EBS, snapshot, restauração e projeto EFS
 
 **Tempo líquido:** 50 minutos<br>
-**Aulas:** 61–71<br>
 **Capítulo:** [B05](../03_Guia_do_Estudante/Capitulos/B05_EBS_Instance_Store_EFS_e_Fundamentos_de_HA.md)<br>
 **Modo:** criação controlada de EC2/EBS; EFS somente em diagrama<br>
 **Custo esperado:** pequeno, variável por Region; limite operacional sugerido: **menos de USD 1** com cleanup no mesmo dia

@@ -1,13 +1,11 @@
 # B11 — Checklist e revisões D+2/D+7
 
-**Inicial:** 06/08/2026<br>
-**D+2:** 08/08/2026<br>
-**D+7:** 13/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** S3, policy, versioning, replication, classes, lifecycle e eventos
 
 ## 1. Estudo inicial
 
-- [ ] [aulas 128–149 + Q09/Q10](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b11);
 - [ ] [capítulo](../03_Guia_do_Estudante/Capitulos/B11_S3_Seguranca_Versioning_Replication_Classes_e_Eventos.md);
 - [ ] [LAB](../05_Laboratorios/LAB_B11_S3_Versioning_Lifecycle_e_Cleanup.md) com cleanup;
 - [ ] [questões](../04_Questoes_e_Revisoes/Blocos/B11_Questoes.md) antes do [gabarito](../04_Questoes_e_Revisoes/Blocos/B11_Gabarito.md);
@@ -28,7 +26,7 @@
 - [ ] todas as versions/markers removidos;
 - [ ] zero bucket B11.
 
-## 2. D+2 — 08/08/2026
+## 2. D+2
 
 Sem consulta:
 
@@ -54,7 +52,7 @@ Sem consulta:
 
 **Resultado:** ____/8. **Erro reaberto:** ____________________.
 
-## 3. D+7 — 13/08/2026
+## 3. D+7
 
 Projete data lake com acesso privado, versioning, CRR para novos/históricos,
 classes/lifecycle, notifications e job de tags em bilhões de objects. Inclua

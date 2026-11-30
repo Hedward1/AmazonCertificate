@@ -1,8 +1,6 @@
 # B13 — Storage híbrido, FSx, DataSync, Transfer Family e Snow
 
-**Data planejada:** 08/08/2026<br>
 **Nível:** iniciante<br>
-**Comece pelas aulas:** [roteiro B13 — aulas 172–181](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b13); assista `172–181` e faça `Q13`<br>
 **Domínio principal:** 3 — Design High-Performing Architectures<br>
 **Tarefas principais:** 3.1 — Determine high-performing and/or scalable storage solutions; 3.5 — Determine high-performing data ingestion and transformation solutions<br>
 **Tarefas secundárias:** 2.2 e 4.1<br>
@@ -23,16 +21,11 @@ Ao concluir, você deverá conseguir:
 9. prever custos de filesystem, gateway, requests e transferência;
 10. evitar provisionar serviços caros somente para treinamento.
 
-## 2. Aulas deste bloco e atualização de 2026
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 172–174 | entenda Snow como padrão de decisão; aplique a atualização abaixo |
-| 175–176 | compare as quatro famílias FSx; hands-on somente walkthrough |
-| 177–178 | escolha o gateway pelo protocolo legado; não implante appliance |
-| 179 | Transfer Family para protocolos de parceiros |
-| 180 | DataSync para cópia online acelerada e verificável |
-| 181 | consolide a matriz única de storage |
+Comece por protocolo, volume, prazo e throughput efetivo.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ### Mudança que invalida uma escolha automática do curso
 
@@ -237,6 +230,17 @@ Sem consulta:
 - [Gabarito B13](../../04_Questoes_e_Revisoes/Blocos/B13_Gabarito.md)
 - [Checklist e revisões B13](../../06_Progresso/B13_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+Você precisa mover 12 TB decimais em 48 horas, mas só pode sustentar 400 Mb/s. Há margem para usar DataSync pela rede?
+
+<details>
+<summary>Resposta comentada</summary>
+
+O limite ideal é cerca de 8,64 TB, antes de overhead. Reavalie a janela, a capacidade de rede ou uma transferência física disponível e compatível. Se clientes SMB precisarem usar arquivos após a migração, avalie FSx para Windows File Server como destino.
+
+</details>
+
 ## 12. Referências oficiais
 
 - [Guia de decisão de storage](https://docs.aws.amazon.com/pdfs/decision-guides/latest/storage-on-aws-how-to-choose/storage-on-aws-how-to-choose.pdf)
@@ -248,3 +252,5 @@ Sem consulta:
 - [Mudança de disponibilidade do Snowball Edge](https://docs.aws.amazon.com/snowball/latest/developer-guide/snowball-edge-availability-change.html)
 - [Histórico oficial da mudança do Snowball Edge](https://docs.aws.amazon.com/snowball/latest/developer-guide/doc-history.html)
 - [Encerramento do suporte ao Snowball](https://aws.amazon.com/snowball/)
+
+[Roteiro complementar da Udemy para B13 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b13).

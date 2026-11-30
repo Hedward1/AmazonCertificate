@@ -5,8 +5,6 @@
 **Tempo líquido:** 39 minutos<br>
 **Espera assíncrona da AWS:** não conta como tempo líquido; não abandone o
 laboratório antes de confirmar o cleanup  
-**Aulas relacionadas:** 36–46, com foco em security groups, EC2 Instance
-Connect, instance roles e modelos de compra  
 **Capítulo relacionado:** [B03 — conexão ao EC2, roles e modelos de
 compra](../03_Guia_do_Estudante/Capitulos/B03_Conexao_EC2_Roles_e_Modelos_de_Compra.md)  
 **Tarefas oficiais:** 1.2 — Design secure workloads and applications; 3.2 —

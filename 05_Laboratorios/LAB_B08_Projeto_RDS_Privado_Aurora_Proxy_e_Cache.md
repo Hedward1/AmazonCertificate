@@ -1,7 +1,6 @@
 # LAB B08 — Projeto RDS privado, Aurora, Proxy e cache
 
 **Tempo:** 35 minutos<br>
-**Aulas:** 87–100<br>
 **Capítulo:** [B08](../03_Guia_do_Estudante/Capitulos/B08_RDS_Aurora_RDS_Proxy_e_ElastiCache.md)<br>
 **Modo:** diagrama e console read-only; criação somente com estimativa aceita<br>
 **Custo esperado do modo recomendado:** USD 0,00

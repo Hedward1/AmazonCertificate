@@ -1,15 +1,13 @@
 # B18 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 14/08/2026<br>
-**D+2:** 16/08/2026 cairia no domingo; revisão transferida para **17/08/2026**<br>
-**D+7:** 21/08/2026<br>
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** serverless architectures, bancos e analytics
 
 ## 1. Conclusão inicial
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b18) | 226–244 e Q17–Q18 | [ ] |
 | [Capítulo](../03_Guia_do_Estudante/Capitulos/B18_Arquiteturas_Serverless_Bancos_e_Analytics.md) | reconstruir matriz | [ ] |
 | [LAB](../05_Laboratorios/LAB_B18_Arquitetura_Serverless_e_Matriz_de_Bancos.md) | diagrama e zero clusters | [ ] |
 | [Questões](../04_Questoes_e_Revisoes/Blocos/B18_Questoes.md) | 10 antes do gabarito | [ ] |
@@ -54,7 +52,7 @@
 
 **Resultado:** ____ / 6
 
-## 3. D+7 — 21/08/2026
+## 3. D+7
 
 Uma loja precisa pedidos relacionais, carrinho key-value, cache, recomendação em
 graph, telemetry, pesquisa textual, SQL ad hoc no S3, BI warehouse e Spark.

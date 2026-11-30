@@ -1,9 +1,6 @@
 # B19 — Analytics, streaming, ingestão segura e serviços de machine learning
 
-**Data planejada:** 15/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B19 — aulas 245–260 e 262–263](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b19); Pule a aula 261: Amazon Personalize está fora do escopo.<br>
-**Quizzes:** Q19 e Q20<br>
 **Domínios oficiais:** 3 — Design High-Performing Architectures<br>
 **Tarefas:** 3.5 principal; 3.3, 4.3 e 1.3 secundárias<br>
 **Pré-requisito:** B18 — serverless, bancos e início de analytics
@@ -23,18 +20,11 @@
     conectividade adequadas ao serviço.
 11. Avaliar operação, segurança e custo antes do serviço.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 245–247 | Amazon QuickSuite no guia SAA-C03; Amazon Quick na documentação do produto; Amazon Quick Sight como componente de BI (título original da aula: QuickSight); Glue e Lake Formation: estudar decisões e responsabilidades |
-| 248–251 | Flink, MSK e pipeline: desenhar; não provisionar clusters |
-| 252–260 | AI/ML: reconhecer entrada, saída e caso de uso |
-| 261 | PULAR: Amazon Personalize fora do escopo |
-| 262–263 | Textract e resumo: consolidar mapa |
-| Q19–Q20 | Fazer depois da recuperação; ignorar eventual item só de Personalize |
+Desenhe um pipeline separando ingestão, transformação, catálogo, consulta e consumo.
 
-Use as aulas para o primeiro mapa, este capítulo para consolidar decisões, o laboratório para praticar e as questões para diagnosticar lacunas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Vocabulário essencial
 
@@ -379,7 +369,7 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 9. Compare IAM, resource policy e endpoint policy em uma ingestão cross-account.
 10. Explique por que TLS, KMS e endpoint privado não são controles equivalentes.
 11. Liste custos residuais.
-12. Explique por que a aula 261 foi pulada.
+12. Em um pipeline de BI, diferencie catálogo de dados, mecanismo SQL e camada de visualização.
 
 ## 13. Ligações com outros blocos
 
@@ -391,6 +381,17 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - Custo deve incluir recursos ociosos e tráfego.
 - Operação gerenciada reduz tarefas, mas não remove responsabilidade.
 - Os simulados combinam estes conceitos.
+
+## Checkpoint de arquitetura
+
+O BI precisa cruzar eventos recentes com arquivos históricos e a equipe já usa PySpark. Como montar uma carga em que novas consultas aproveitem arquivos colunares?
+
+<details>
+<summary>Resposta comentada</summary>
+
+Uma solução batch pode usar S3 para entrada, AWS Glue com Spark para gerar Parquet particionado, Glue Data Catalog para metadados e Athena para SQL. Se o SLA exigir processamento contínuo, avalie ingestão e streaming separadamente. Compare latência, bytes lidos e esforço operacional.
+
+</details>
 
 ## 14. Referências oficiais AWS
 
@@ -420,3 +421,5 @@ Faça inventário antes e depois. Exclua somente recursos criados por você e id
 - [Questões B19](../../04_Questoes_e_Revisoes/Blocos/B19_Questoes.md)
 - [Gabarito B19](../../04_Questoes_e_Revisoes/Blocos/B19_Gabarito.md)
 - [Checklist e revisões B19](../../06_Progresso/B19_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B19 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b19).

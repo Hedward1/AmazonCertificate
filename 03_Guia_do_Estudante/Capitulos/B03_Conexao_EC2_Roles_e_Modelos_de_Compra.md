@@ -1,10 +1,6 @@
 # B03 — Conexão ao EC2, instance roles e modelos de compra
 
-**Data planejada:** 28/07/2026  
 **Nível:** iniciante absoluto  
-**Comece pelas aulas da Udemy:** [roteiro B03 — aulas
-036–046](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b03);
-assista `036–037`, `040` e `042–046` e consulte `038–039` e `041`  
 **Domínios oficiais:** 1 — Design Secure Architectures; 3 — Design
 High-Performing Architectures; 4 — Design Cost-Optimized Architectures  
 **Tarefas principais:** 1.1 — Design secure access to AWS resources; 1.2 —
@@ -31,29 +27,17 @@ Ao terminar, você deverá conseguir:
 11. lançar e terminar uma instância de laboratório sem deixar recursos
     residuais.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 36 — Security Groups Hands On | executar no LAB B03 |
-| 37 — SSH Overview | estudar integralmente |
-| 38 — SSH no Linux/macOS | acelerar os comandos específicos da plataforma |
-| 39–40 — SSH no Windows | estudar; Windows é o ambiente deste projeto |
-| 41 — SSH Troubleshooting | usar como checklist de diagnóstico |
-| 42 — EC2 Instance Connect | estudar e comparar com Session Manager |
-| 43 — EC2 Instance Roles Demo | estudar integralmente |
-| 44 — EC2 purchasing options | alta prioridade para a prova |
-| 45 — Spot Instances e Spot Fleet | estudar Spot; aplicar a atualização de 2026 |
-| 46 — Launch Types Hands On | acompanhar no console; não comprar compromissos |
+Classifique a carga por previsibilidade e tolerância a interrupções. Examine separadamente como o operador acessa a instância.
 
-As aulas de SSH para Linux, macOS e Windows repetem o mesmo modelo mental. Não é
-necessário refazer o laboratório em três sistemas operacionais. Concentre-se em
-rede, porta, usuário da AMI, chave e método de conexão.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
+
+Para diagnosticar uma conexão remota, confira rede, porta, usuário da AMI, chave e método de conexão.
 
 ### Atualizações importantes em 2026
 
-- **Session Manager** deve entrar na comparação mesmo que a aula se concentre
-  em SSH e EC2 Instance Connect. Ele permite administração controlada por IAM
+- **Session Manager** deve entrar na comparação ao lado de SSH e EC2 Instance Connect. Ele permite administração controlada por IAM
   sem abrir portas de entrada e sem administrar SSH keys.
 - **Spot Fleet usa uma API legada sem investimento planejado.** Em novos
   projetos, a AWS recomenda Amazon EC2 Auto Scaling para gerenciar o ciclo de
@@ -843,6 +827,17 @@ Responda sem consultar:
 - [Gabarito B03](../../04_Questoes_e_Revisoes/Blocos/B03_Gabarito.md)
 - [Revisões B03](../../06_Progresso/B03_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+Um processamento PySpark salva checkpoints no S3 e pode reiniciar. A operação precisa inspecionar a EC2 sem portas de entrada administrativas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Avalie Spot para executores recuperáveis, com capacidade On-Demand quando houver requisito de continuidade. Use Session Manager com agente SSM, role apropriada e conectividade aos endpoints necessários. Refaça a decisão se a carga não tolerar interrupções.
+
+</details>
+
 ## 22. Referências oficiais
 
 - [Connect to an EC2 instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect.html)
@@ -873,3 +868,5 @@ Responda sem consultar:
 - [Terminate EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/how-ec2-instance-termination-works.html)
 
 **Referências verificadas em:** 01/08/2026.
+
+[Roteiro complementar da Udemy para B03 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b03).

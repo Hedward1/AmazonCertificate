@@ -7,56 +7,26 @@
 
 ## Como usar este guia
 
-Este guia é autossuficiente: o curso da Udemy fornece a sequência de aulas,
-mas a documentação oficial vigente da AWS determina comportamento, escopo e
-recomendações. Assistir a uma aula não significa dominar o tópico.
+Abra o [plano de estudo dia a dia](../02_Planejamento/Estudo_Dia_a_Dia_SAA-C03.md) e siga a sessão correspondente ao seu próximo bloco. Os [capítulos B01–B25](Capitulos/README.md) explicam os conceitos em português e preservam termos oficiais em inglês. Use a sequência leitura, decisão, laboratório, questões e revisão.
 
-Cada assunto seguirá a progressão:
+Acompanhe os erros no [Caderno de Erros](../04_Questoes_e_Revisoes/Caderno_de_Erros_SAA-C03.md) e consulte a [matriz de competências](../02_Planejamento/Matriz_Competencias_Oficiais_SAA-C03.csv) para localizar tópicos a revisar. As aulas da Udemy ficam no [roteiro complementar](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md).
 
-> Compreender -> Comparar -> Aplicar -> Resolver -> Revisar
-
-Arquivos de controle:
-
-- [Perfil de estudo](../00_Projeto/Perfil_Estudo_SAA-C03.md)
-- [Mapa oficial do exame](../01_Fontes/AWS_Oficial/Mapa_Oficial_SAA-C03.md)
-- [Inventário do curso](../01_Fontes/Udemy/Inventario_Curso_Udemy_SAA-C03.csv)
-- [Matriz de cobertura](../02_Planejamento/Matriz_Cobertura_SAA-C03.csv)
-- [Cronograma diário](../02_Planejamento/Cronograma_Diario_SAA-C03.md)
-- [Roteiro diário das aulas da
-  Udemy](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md)
-- [Apostila de questões](../04_Questoes_e_Revisoes/Apostila_de_Questoes_SAA-C03.md)
-- [Gabarito comentado](../04_Questoes_e_Revisoes/Gabarito_Comentado_SAA-C03.md)
-- [Caderno de erros](../04_Questoes_e_Revisoes/Caderno_de_Erros_SAA-C03.md)
-
-## Sumário planejado
-
-**Blocos disponíveis:** [B01–B25 completos](Capitulos/README.md), na mesma
-ordem do cronograma. Comece pelo B01 e abra, no início de cada capítulo, as
-aulas correspondentes da Udemy.
+## Sumário temático
 
 ### Parte I - Fundamentos, identidade e computação
 
 1. Infraestrutura global, Regions, Availability Zones e responsabilidade compartilhada  
-   Curso: seções 1 a 3.
 2. IAM, autenticação, autorização e segurança da conta  
-   Curso: seções 4 e 25.
 3. Amazon EC2, tipos de instância e modelos de compra  
-   Curso: seções 5 e 6.
 4. EBS, instance store, AMIs e Amazon EFS  
-   Curso: seção 7.
 5. Elastic Load Balancing, Auto Scaling e alta disponibilidade  
-   Curso: seção 8.
 
 ### Parte II - Bancos, armazenamento e entrega global
 
 6. Amazon RDS, Aurora, Aurora Serverless, ElastiCache e proxies  
-   Curso: seção 9.
 7. Route 53, políticas de roteamento e DNS híbrido  
-   Curso: seção 10.
 8. Arquiteturas clássicas e Elastic Beanstalk  
-   Curso: seção 11.
 9. Amazon S3: fundamentos, classes, desempenho e ciclo de vida  
-   Curso: seções 12 e 13.
 10. Segurança do S3, criptografia e proteção de objetos  
     Curso: seção 14.
 11. CloudFront, Global Accelerator e edge  
@@ -122,7 +92,7 @@ Cada capítulo deverá conter:
 
 1. identificação na matriz;
 2. domínio e tarefas oficiais;
-3. aulas correspondentes;
+3. roteiro de leitura e checkpoint com resposta comentada;
 4. objetivos de aprendizagem;
 5. pré-requisitos;
 6. vocabulário essencial em inglês;

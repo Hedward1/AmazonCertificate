@@ -1,9 +1,6 @@
 # B23 — Redes avançadas, endpoints, conectividade híbrida e IPv6
 
-**Data planejada:** 20/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B23 — aulas 327–345](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b23); Nenhuma aula é pulada.<br>
-**Quizzes:** Nenhum; Q24 fica no B24<br>
 **Domínios oficiais:** 3 — High-Performing; 1 — Secure<br>
 **Tarefas:** 3.4 principal; 1.2, 2.2 e 4.4 secundárias<br>
 **Pré-requisito:** B22 — segurança e fundamentos de VPC
@@ -21,18 +18,11 @@
 9. Projetar dual-stack.
 10. Usar egress-only Internet Gateway.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 327–330 | NAT, SG e NACL |
-| 331–336 | Peering, endpoints e Flow Logs |
-| 337–341 | VPN, Direct Connect e Transit Gateway; somente arquitetura |
-| 342 | Traffic Mirroring |
-| 343–345 | IPv6 e egress-only IGW |
-| Q24 | Não fazer ainda; seção termina no B24 |
+Identifique se a aplicação precisa de acesso a um serviço específico ou de roteamento entre redes inteiras.
 
-Use aulas, capítulo, laboratório e questões nessa ordem. Não copie credenciais nem crie recursos pagos para reproduzir telas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ## 3. Vocabulário essencial
 
@@ -315,6 +305,17 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - Custo inclui recursos ociosos.
 - Simulados integram blocos.
 
+## Checkpoint de arquitetura
+
+Uma equipe deve consumir uma API privada de outra VPC com CIDR sobreposto, expondo apenas esse serviço.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Avalie PrivateLink com endpoint service compatível e interface endpoint do consumidor. A conexão é ao serviço publicado. Para conectar várias redes inteiras com roteamento transitivo, avalie Transit Gateway, cuidando das sobreposições e segmentação.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [VPC peering](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html)
@@ -337,3 +338,5 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - [Questões B23](../../04_Questoes_e_Revisoes/Blocos/B23_Questoes.md)
 - [Gabarito B23](../../04_Questoes_e_Revisoes/Blocos/B23_Gabarito.md)
 - [Checklist e revisões B23](../../06_Progresso/B23_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B23 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b23).

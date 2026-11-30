@@ -1,17 +1,13 @@
 # Retomada SAA-C03 | Estudo por decisão de arquitetura
 
-O [cronograma original](Cronograma_Diario_SAA-C03.md) conserva a ordem e a
-distribuição do material. Suas datas de julho/agosto são históricas. Use como
-dia zero a próxima sessão que você realmente fizer, sem recomeçar só porque
-a agenda original passou.
+Use a próxima sessão como ponto de partida no [plano de estudo dia a dia](Estudo_Dia_a_Dia_SAA-C03.md). Se já estudou algum bloco, use o checkpoint e as questões inéditas para identificar onde retomar.
 
 ## Primeira sessão: IAM e EC2, 45–60 min
 
 1. **5 min, sem consulta:** explique quem assume uma role, quem define o que ela
    pode fazer e como uma EC2 recebe as credenciais. Se faltar uma peça, revise
    só esse trecho do [B02](../03_Guia_do_Estudante/Capitulos/B02_IAM_Aplicado_CLI_EC2_e_Security_Groups.md).
-2. **15–20 min:** retome pelo primeiro item pendente do [roteiro B02](Roteiro_de_Aulas_por_Dia_SAA-C03.md#b02).
-   Se a aula 026 estiver concluída, siga de 027. Não marque estudo anterior sem evidência.
+2. **15–20 min:** leia as seções 4 e 5 do B02 e tente o checkpoint. Explique quem autentica a pessoa na CLI, quem assume a role da aplicação e o que concede `s3:GetObject` ao processo.
 3. **15–20 min:** faça a validação de identidade do [LAB B02](../05_Laboratorios/LAB_B02_CLI_Roles_e_Auditoria_IAM.md)
    e desenhe o caminho EC2 → S3 com role e policy de prefixo. Não lance instância
    nesta sessão. Se não tiver ambiente disponível, desenhe e registre a parte
@@ -45,7 +41,7 @@ delas como inédita ao usar o questionário completo.
 ## Pronto para marcar?
 
 - Use dois [simulados](../04_Questoes_e_Revisoes/Simulados/README.md) que você
-  ainda não viu (por exemplo, SIM-A e SIM-C), 65 questões em até 130 minutos,
+  ainda não viu, conforme a sequência SIM-A, SIM-B e SIM-C do plano diário, 65 questões em até 130 minutos,
   sem banco, material ou gabarito.
 - Meta de treino do projeto: pelo menos 80% em duas tentativas inéditas
   consecutivas e pelo menos 75% em cada domínio em ambas. Revise erros e chutes

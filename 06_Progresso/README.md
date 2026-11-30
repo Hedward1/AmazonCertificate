@@ -4,8 +4,9 @@ Esta pasta contém os checklists dos blocos e os registros de revisão D+2 e D+7
 O histórico de erros permanece no
 [Caderno de Erros](../04_Questoes_e_Revisoes/Caderno_de_Erros_SAA-C03.md).
 
-Uma revisão conta como concluída somente depois de tentar recuperar o conteúdo
-sem consultar o material.
+Anote a data real em que concluiu o estudo inicial. Use essa data para agendar
+D+2 e D+7. Uma revisão conta como concluída depois que você tenta recuperar o
+conteúdo sem consulta e corrige os erros.
 
 ## Blocos disponíveis
 

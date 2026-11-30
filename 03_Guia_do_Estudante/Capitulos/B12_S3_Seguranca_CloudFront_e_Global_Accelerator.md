@@ -1,8 +1,6 @@
 # B12 — Segurança do S3, CloudFront e Global Accelerator
 
-**Data planejada:** 07/08/2026<br>
 **Nível:** iniciante<br>
-**Comece pelas aulas:** [roteiro B12 — aulas 150–171](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b12); assista `150–171` e faça `Q11–Q12`<br>
 **Domínios oficiais:** 1 — Design Secure Architectures; 3 — Design High-Performing Architectures<br>
 **Tarefas principais:** 1.1 — Design secure access to AWS resources; 1.3 — Determine appropriate data security controls; 3.4 — Determine high-performing and/or scalable network architectures<br>
 **Tarefas secundárias:** 1.2, 2.2 e 4.4<br>
@@ -23,25 +21,17 @@ Ao terminar, você deverá conseguir:
 9. prever custos de KMS, logs, invalidações, transferência e IPv4;
 10. identificar resíduos no cleanup.
 
-## 2. Como estudar as aulas
+## 2. Roteiro de leitura
 
-| Aulas | Foco |
-|---|---|
-| 150–153 | modelos de encryption, default encryption e DSSE-KMS |
-| 154–155 | CORS como regra do navegador, não autorização |
-| 156–159 | MFA Delete, server access logging e auditoria |
-| 160–161 | URL pré-assinada, expiração e permissões de quem assina |
-| 162 | Vault Lock versus S3 Object Lock; foque Object Lock |
-| 163 | Access Points e políticas por aplicação |
-| 164 | reconhecer Object Lambda e ler a atualização de disponibilidade abaixo |
-| 165–169 | CloudFront, origem privada, restrição geográfica e invalidation |
-| 170–171 | Global Accelerator e endereços anycast estáticos |
+Identifique o que exige cache HTTP e o que exige autorização temporária por objeto.
+
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
 ### Atualização importante em 2026
 
 Desde **7 de novembro de 2025**, S3 Object Lambda está disponível apenas para
 clientes que já o utilizavam e para determinados parceiros APN. Para uma conta
-nova, trate a aula 164 como reconhecimento histórico e escolha alternativas
+nova, trate S3 Object Lambda como contexto histórico e avalie alternativas
 como Lambda por API Gateway/Function URL, transformação no cliente ou uma
 solução de transformação de imagens com CloudFront.
 
@@ -261,6 +251,17 @@ Sem consulta, responda:
 - [Gabarito B12](../../04_Questoes_e_Revisoes/Blocos/B12_Gabarito.md)
 - [Checklist e revisões B12](../../06_Progresso/B12_Checklist_e_Revisoes.md)
 
+## Checkpoint de arquitetura
+
+O navegador precisa subir um arquivo para um bucket privado e depois baixar relatórios por um domínio global com origem privada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Emita URL pré-assinada de curta duração para upload autorizado e configure CORS para a origem web, se necessário. Use CloudFront com OAC e política de bucket restrita para leitura pela distribuição. Se os relatórios também exigirem autorização do usuário, use URLs ou cookies assinados do CloudFront.
+
+</details>
+
 ## 14. Referências oficiais
 
 - [Default encryption no S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
@@ -271,3 +272,5 @@ Sem consulta, responda:
 - [Restringir origem S3 com OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)
 - [CloudFront caching](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html)
 - [O que é AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html)
+
+[Roteiro complementar da Udemy para B12 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b12).

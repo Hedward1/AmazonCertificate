@@ -1,9 +1,6 @@
 # B24 — Custos de rede, disaster recovery, migração e arquiteturas integradas
 
-**Data planejada:** 21/08/2026<br>
 **Nível:** iniciante absoluto<br>
-**Comece pelas aulas da Udemy:** [roteiro B24 — aulas 346–366](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b24); Nenhuma aula é pulada.<br>
-**Quizzes:** Q24, Q25 e Q26<br>
 **Domínios oficiais:** 2 — Resilient; 3 — High-Performing; 4 — Cost-Optimized<br>
 **Tarefas:** 2.2, 3.5 e 4.4 principais; tarefas integradas secundárias<br>
 **Pré-requisito:** B23 — redes avançadas
@@ -21,18 +18,13 @@
 9. Posicionar Network Firewall.
 10. Integrar eventos, cache, HPC e HA.
 
-## 2. Como estudar as aulas deste bloco
+## 2. Roteiro de leitura
 
-| Aulas | Tratamento |
-|---|---|
-| 346–350 | Concluir VPC, custos e Network Firewall |
-| 351–361 | DR e migração; somente arquitetura |
-| 362–366 | Arquiteturas integradas |
-| Q24–Q26 | Fazer no timebox; excedente vai ao início do B25 |
+Escreva limites de perda e de indisponibilidade antes de escolher o custo do ambiente de recuperação.
 
-Use aulas, capítulo, laboratório e questões nessa ordem. Não copie credenciais nem crie recursos pagos para reproduzir telas.
+Leia as seções seguintes, resolva os cenários e aplique a decisão no laboratório. Use o checkpoint deste capítulo para conferir a compreensão antes das questões.
 
-### Classificação da atualização da aula 360
+### Disponibilidade de serviços para transferência física
 
 - **`núcleo SAA-C03`:** decidir a transferência pelo volume, prazo, throughput efetivo e possibilidade de usar rede. DataSync automatiza transferências online de storages suportados; Direct Connect pode tornar um fluxo recorrente mais previsível. Preserve também o padrão histórico de decisão “rede insuficiente versus transporte físico”, sem tratar uma tecnologia legada como escolha automática.
 - **`atualização relevante`:** Snowball Edge não aceita novos clientes desde 07/11/2025 e o suporte nas Regions comerciais termina em 31/12/2026. Portanto, não o proponha como solução nova sem contexto de transição.
@@ -318,6 +310,17 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - Custo inclui recursos ociosos.
 - Simulados integram blocos.
 
+## Checkpoint de arquitetura
+
+O negócio tolera perder até 15 minutos de dados e ficar até 1 hora indisponível. Os backups atuais são diários.
+
+<details>
+<summary>Resposta comentada</summary>
+
+Avalie replicação ou recuperação point-in-time que consiga atender ao RPO, e pilote warm standby ou outra topologia que cumpra o RTO em teste. Meça detecção, promoção, restabelecimento e validação do tráfego. Teste também recuperação de corrupção lógica.
+
+</details>
+
 ## 14. Referências oficiais AWS
 
 - [DR options](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html)
@@ -341,3 +344,5 @@ Faça inventário antes e depois. Exclua apenas recursos criados pelo bloco.
 - [Questões B24](../../04_Questoes_e_Revisoes/Blocos/B24_Questoes.md)
 - [Gabarito B24](../../04_Questoes_e_Revisoes/Blocos/B24_Gabarito.md)
 - [Checklist e revisões B24](../../06_Progresso/B24_Checklist_e_Revisoes.md)
+
+[Roteiro complementar da Udemy para B24 (opcional)](../../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b24).

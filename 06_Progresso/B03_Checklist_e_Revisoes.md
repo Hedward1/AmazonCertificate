@@ -1,8 +1,7 @@
 # B03 — Checklist e revisões D+2/D+7
 
-**Estudo inicial:** 28/07/2026  
-**D+2:** 30/07/2026  
-**D+7:** 04/08/2026  
+**Datas reais:** estudo ____/____ · D+2 ____/____ · D+7 ____/____
+
 **Conteúdo:** acesso ao EC2, SSH, EC2 Instance Connect, Session Manager,
 instance roles, IMDSv2 e modelos de compra
 
@@ -10,8 +9,6 @@ instance roles, IMDSv2 e modelos de compra
 
 | Atividade | Critério | Estado |
 |---|---|---|
-| [Aulas B03](../02_Planejamento/Roteiro_de_Aulas_por_Dia_SAA-C03.md#b03) | assistir 36–37, 40 e 42–46; consultar as alternativas de sistema operacional e troubleshooting | [ ] |
-| Quiz da seção 5 | fazer na Udemy e registrar somente resultado e erros | [ ] |
 | [Capítulo B03](../03_Guia_do_Estudante/Capitulos/B03_Conexao_EC2_Roles_e_Modelos_de_Compra.md) | explicar os dez objetivos sem consulta | [ ] |
 | [Laboratório B03](../05_Laboratorios/LAB_B03_EC2_Web_Role_e_Cleanup.md) | lançar uma instância, validar e provar o cleanup | [ ] |
 | [Questões B03](../04_Questoes_e_Revisoes/Blocos/B03_Questoes.md) | responder as 10 antes de abrir o gabarito | [ ] |
@@ -21,7 +18,6 @@ instance roles, IMDSv2 e modelos de compra
 
 ### Resultado inicial
 
-- **Quiz da Udemy:** ____%
 - **Questões autorais:** ____ / 10
 - **Respostas com confiança baixa:** ____
 - **Tempo das questões:** ____ minutos
@@ -43,7 +39,7 @@ Marque somente depois de conferir:
 - [ ] role e instance profile B03 excluídos;
 - [ ] EC2 Global View verificado.
 
-## 2. D+2 — 30/07/2026
+## 2. D+2
 
 Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 
@@ -79,7 +75,7 @@ Não releia o capítulo antes da tentativa. Use no máximo 10 minutos.
 - **Erros reabertos:**
 - **Cleanup ainda confirmado:** sim / não
 
-## 3. D+7 — 04/08/2026
+## 3. D+7
 
 Resolva o cenário sem consultar. Use no máximo 12 minutos.
 
